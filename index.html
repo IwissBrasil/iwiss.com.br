@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IWISS Brasil | Ferramentas de crimpagem para cabos e terminais</title>
+<meta name="description" content="IWISS Brasil: representante oficial da IWISS Tools. Alicates de crimpagem, desencapadores e ferramentas para cabos e terminais. Atendimento a empresas, revendas e distribuidores.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--orange:#ea5504;--orange-d:#c94600;--slate:#263840;--slate-d:#20323a;--gray:#526973;--mist:#edf3f1;--line:#cbd6d0;--ink:#242725}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Plus Jakarta Sans",Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+  /* topo */
+  .topbar{background:var(--slate-d);color:#cbd6d0;font-size:13px}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;height:36px;align-items:center}
+  .topbar a{text-decoration:none}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:20}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo img{height:40px;width:auto}
+  nav a{margin-left:26px;text-decoration:none;font-weight:600;font-size:15px;color:var(--slate)}
+  nav a:hover{color:var(--orange)}
+  nav .nav-cta{background:var(--orange);color:#fff;padding:10px 18px;border-radius:4px}
+  nav .nav-cta:hover{background:var(--orange-d);color:#fff}
+  /* botões */
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:4px;font-weight:700;text-decoration:none;font-size:15px;transition:.15s}
+  .btn-o{background:var(--orange);color:#fff}.btn-o:hover{background:var(--orange-d)}
+  .btn-l{border:2px solid currentColor}
+  .link{color:var(--orange);font-weight:700;text-decoration:none}
+  .link:hover{text-decoration:underline}
+  /* hero */
+  .hero{background:var(--slate);color:#fff;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--orange)}
+  .hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.08;font-weight:800;margin:14px 0 20px;letter-spacing:-1px}
+  .hero p.lead{color:#cbd6d0;font-size:18px;max-width:560px;margin-bottom:32px}
+  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .btn-l{color:#fff}
+  .hero .btn-l:hover{background:#fff;color:var(--slate)}
+  .hero-img{border-radius:6px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .hero-img img{width:100%;height:100%;object-fit:cover}
+  .badge-row{display:flex;flex-direction:column;gap:8px;margin-top:36px;font-size:15px;color:#cbd6d0;max-width:600px}
+  /* seções */
+  section{padding:88px 0}
+  .head{max-width:720px;margin-bottom:44px}
+  h2{font-size:clamp(28px,3.2vw,40px);line-height:1.15;font-weight:800;color:var(--slate);letter-spacing:-.5px;margin:10px 0 14px}
+  .head p{color:var(--gray);font-size:17px}
+  .mist{background:var(--mist)}
+  .grid{display:grid;gap:24px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+  .card .ph{aspect-ratio:16/10;overflow:hidden}
+  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .card:hover .ph img{transform:scale(1.04)}
+  .card .bd{padding:24px;flex:1;display:flex;flex-direction:column}
+  .card h3{font-size:19px;color:var(--slate);margin-bottom:8px}
+  .card p{color:var(--gray);font-size:15px;flex:1}
+  .card .link{margin-top:16px}
+  .tile{background:#fff;border-top:4px solid var(--orange);padding:30px;border-radius:0 0 6px 6px}
+  .tile h3{font-size:20px;color:var(--slate);margin-bottom:10px}
+  .tile p{color:var(--gray)}
+  .tile .link{display:inline-block;margin-top:16px}
+  .apps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+  .apps div{padding:22px 0;border-bottom:1px solid var(--line);font-weight:700;color:var(--slate);display:flex;gap:12px}
+  .apps div span{color:var(--orange)}
+  .card .ph.dl{background:#fff;border-bottom:1px solid var(--line)}
+  .card .ph.dl img{object-fit:contain;padding:12px}
+  /* faixa laranja */
+  .band{background:var(--orange);color:#fff}
+  .band .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-top:56px;padding-bottom:56px}
+  .band h2{color:#fff;margin:0 0 6px}
+  .band p{color:#ffe3d2}
+  .band .btn{background:#fff;color:var(--orange-d)}
+  .band .btn:hover{background:var(--slate);color:#fff}
+  /* distribuidores */
+  .dist{background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px;text-decoration:none;display:block}
+  .dist small{color:var(--orange);font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:12px}
+  .dist h3{color:var(--slate);margin:6px 0 4px}
+  .dist p{color:var(--gray);font-size:15px}
+  a.dist:hover{border-color:var(--orange)}
+  /* contato */
+  .contact{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .contact div{border-left:3px solid var(--orange);padding-left:18px}
+  .contact h3{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--gray);margin-bottom:6px}
+  .contact a,.contact p{font-weight:700;color:var(--slate);text-decoration:none;word-break:break-word}
+  .contact a:hover{color:var(--orange)}
+  .contact small{display:block;font-size:13px;color:var(--gray);margin-top:4px}
+  .logos{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-bottom:44px}
+  .logos div{aspect-ratio:3/2;border:1px solid var(--line);border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:center;padding:16px;color:#9fb0b8;font-size:13px;text-align:center}
+  .logos img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(1);opacity:.75;transition:.2s}
+  .logos div:hover img{filter:none;opacity:1}
+  .logos-5{grid-template-columns:repeat(5,1fr)}
+  .sub{font-size:20px;color:var(--slate);margin-bottom:16px}
+  @media(max-width:960px){.logos{grid-template-columns:repeat(3,1fr)}}
+  footer{background:var(--slate-d);color:#9fb0b8;font-size:14px;padding:36px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+  footer .legal{flex-basis:100%;font-size:12px;opacity:.75;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:4px}
+  footer img{height:30px;filter:brightness(0) invert(1);opacity:.85}
+  .wa{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;border-radius:99px;padding:14px 20px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:30}
+  @media(max-width:960px){
+    nav a:not(.nav-cta){display:none}
+    .menu-btn{display:inline-flex}
+    header.aberto nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08);display:flex;flex-direction:column;align-items:stretch;padding:8px 20px 20px}
+    header.aberto nav a:not(.nav-cta){display:block;margin:0;padding:14px 0;border-bottom:1px solid var(--line)}
+    header.aberto nav .nav-cta{margin:16px 0 0;text-align:center}
+    .hero .wrap,.g3,.g2,.apps{grid-template-columns:1fr}
+    .contact{grid-template-columns:1fr 1fr}
+    section{padding:64px 0}
+    .topbar .hide-m{display:none}
+  }
+.creators{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-bottom:44px}
+.creator{border:1px solid var(--line);border-radius:6px;background:#fff;padding:20px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--slate);transition:.2s}
+.creator:hover{border-color:var(--orange)}
+.creator img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin-bottom:8px}
+.creator strong{font-size:15px}.creator span{font-size:13px;color:var(--orange)}.creator em{font-style:normal;font-size:12px;color:var(--gray)}
+.creator-vazio{justify-content:center;color:var(--line);min-height:170px}
+@media(max-width:960px){.creators{grid-template-columns:repeat(2,1fr)}}
+.stores{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:44px}
+.store{display:flex;flex-direction:column;gap:6px;align-items:flex-start;background:#fff;border:2px solid var(--orange);border-radius:8px;padding:32px;text-decoration:none}
+.store small{color:var(--orange);font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:12px}
+.store h3{color:var(--slate);font-size:24px}.store p{color:var(--gray);font-size:15px;margin-bottom:12px}
+.store .btn{background:var(--orange);color:#fff}
+a.store:hover{box-shadow:0 8px 24px rgba(234,85,4,.15)}
+.logos .vazio{color:var(--line);font-size:14px;text-align:center}
+@media(max-width:960px){.stores{grid-template-columns:1fr}}
+.mapa{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start;margin-bottom:20px}
+.mapa svg{width:100%;height:auto}
+.mapa path{fill:#dfe6e2;stroke:#fff;stroke-width:1;cursor:pointer;transition:fill .15s}
+.mapa path[data-reg="N"]{fill:#e4eae7}.mapa path[data-reg="NE"]{fill:#d2dcd7}.mapa path[data-reg="CO"]{fill:#c5d1cb}.mapa path[data-reg="SE"]{fill:#d9e1dd}.mapa path[data-reg="S"]{fill:#bccac3}
+.mapa path.tem{fill:#f3a77d!important}
+.mapa path.hover{fill:var(--orange)!important}
+.mapa path.ativo{fill:var(--orange-d)!important}
+.mapa .siglas text{font-size:15px;font-weight:700;fill:var(--slate);text-anchor:middle;pointer-events:none}
+.mapa-painel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px;position:sticky;top:90px}
+.mapa-painel label{display:block;font-weight:700;color:var(--slate);margin-bottom:8px}
+.mapa-painel select{width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;font:inherit;margin-bottom:20px}
+.mapa-painel h4{color:var(--slate);font-size:20px;margin-bottom:12px}
+.mapa-dica,.mapa-painel p{color:var(--gray);font-size:15px}
+.rev{border-left:3px solid var(--orange);padding:4px 0 4px 14px;margin-bottom:16px}
+.rev strong{display:block;color:var(--slate)}.rev span{display:block;font-size:14px;color:var(--gray)}
+.rev a{font-size:14px;color:var(--orange-d);font-weight:700;text-decoration:none;margin-right:12px}
+.mapa-painel .btn{background:var(--orange);color:#fff;margin-top:12px}
+@media(max-width:960px){.mapa{grid-template-columns:1fr}.mapa-painel{position:static}}
+.logos>div{min-width:0}
+@media(max-width:600px){.contact{grid-template-columns:1fr}.logos .vazio{font-size:11px}}
+.menu-btn{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:12px;background:none;border:1px solid var(--line);border-radius:4px;cursor:pointer;padding:0 11px}
+.menu-btn span{display:block;height:2px;background:var(--slate);border-radius:2px}
+@media(max-width:960px){.menu-btn{display:inline-flex}}
+nav .nav-cta{white-space:nowrap}
+header nav{margin-left:auto}
+@media(max-width:600px){header:not(.aberto) nav .nav-cta{display:none}}
+.news{background:var(--slate);color:#fff}
+.news .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:center}
+.news h2{color:#fff;margin:8px 0 12px}.news-txt p{color:#cbd6d0}
+.news-form{background:#fff;border-radius:8px;padding:28px;color:var(--slate);display:flex;flex-direction:column;gap:14px}
+.news-form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.news-form input,.news-form select{font:inherit;font-weight:400;padding:11px 12px;border:1px solid var(--line);border-radius:4px;width:100%;min-width:0}
+.news-form .f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.news-form .f3{display:grid;grid-template-columns:1.3fr 1.3fr .8fr;gap:14px}
+.news-form .chk{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;font-size:13px;color:var(--gray)}
+.news-form .chk input{width:auto;margin-top:3px}
+.news-form .btn{background:var(--orange);color:#fff;border:0;cursor:pointer;justify-content:center}
+.news-form .btn:disabled{opacity:.6;cursor:wait}
+.news-form .hp{position:absolute;left:-9999px;width:1px;height:1px}
+.news-msg{font-size:14px;font-weight:600;min-height:1em}.news-msg.ok{color:#1a8a3a}.news-msg.erro{color:#c0392b}
+@media(max-width:960px){.news .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){.news-form .f2,.news-form .f3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Representante oficial IWISS Tools® no Brasil</span>
+  <span class="hide-m"><a href="mailto:contato@iwiss.com.br">contato@iwiss.com.br</a> · <a href="https://wa.me/5511971176664">(11) 97117-6664</a></span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#"><img src="img/logo-iwiss-brasil.png" alt="IWISS Brasil" width="117" height="40"></a>
+  <nav>
+    <a href="#produtos">Produtos</a>
+    <a href="#aplicacoes">Aplicações</a>
+    <a href="#parceiros">Revenda</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#downloads">Downloads</a>
+    <a href="#distribuidores">Onde comprar</a>
+    <a href="#clientes">Clientes e parceiros</a>
+    <a class="nav-cta" href="#contato">Fale conosco</a>
+  </nav>
+  <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" style="padding:0"><div class="wrap">
+  <div>
+    <div class="eyebrow">IWISS Brasil · Alta performance em crimpagem profissional</div>
+    <h1>Ferramentas para cabos e terminais.<br>Feitas para o seu negócio.</h1>
+    <p class="lead">Encontre a ferramenta certa para o seu terminal ou conector. Atendemos profissionais, empresas, revendas e distribuidores no Brasil e em toda a América Latina, com suporte técnico e produtos originais de fábrica.</p>
+    <div class="actions">
+      <a class="btn btn-o" href="#produtos">Ver ferramentas ↗</a>
+      <a class="btn btn-l" href="#parceiros">Quero revender IWISS Brasil ↗</a>
+    </div>
+    <div class="badge-row">
+      <div>✓ Representação oficial da fábrica</div>
+      <div>✓ Líder na América Latina no fornecimento de ferramentas de crimpagem, com venda, envio e atendimento para toda a região</div>
+      <div>✓ Suporte técnico especializado e dedicado, 24 horas por dia, 7 dias por semana, inclusive para ajudar na escolha do modelo certo</div>
+      <div>✓ Garantia de 12 a 36 meses, com número de série gravado a laser para rastreabilidade de cada ferramenta</div>
+    </div>
+  </div>
+  <div class="hero-img"><img src="img/hero-automotivo.webp" alt="Alicate IWISS iCrimp em uso em chicote elétrico automotivo"></div>
+</div></section>
+
+<section id="produtos"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Linhas de produtos</div>
+    <h2>Comece pela conexão.</h2>
+    <p>Cada terminal pede uma ferramenta e uma matriz certas. Escolha a linha e fale com a gente para indicar o modelo exato.</p>
+  </div>
+  <div class="grid g3">
+    <div class="card"><div class="ph"><img src="img/contatos.webp" alt="Alicates para contatos e conectores" loading="lazy"></div><div class="bd">
+      <h3>Contatos e conectores</h3><p>Alicates para terminais Deutsch, Amphenol, Molex, JST e contatos torneados ou estampados, além de extratores.</p>
+      <a class="link" href="https://wa.me/5511971176664?text=Ol%C3%A1%2C%20quero%20ajuda%20com%20alicates%20para%20contatos%20e%20conectores">Pedir indicação ↗</a></div></div>
+    <div class="card"><div class="ph"><img src="img/terminais-compressao.webp" alt="Alicates para terminais de compressão" loading="lazy"></div><div class="bd">
+      <h3>Terminais de compressão e baterias</h3><p>Alicates manuais para terminais tubulares e olhais de cabos de bitola grande.</p>
+      <a class="link" href="https://wa.me/5511971176664?text=Ol%C3%A1%2C%20quero%20ajuda%20com%20alicates%20para%20terminais%20de%20compress%C3%A3o">Pedir indicação ↗</a></div></div>
+    <div class="card"><div class="ph"><img src="img/paineis.webp" alt="Painel elétrico com bornes e fiação organizada" loading="lazy"></div><div class="bd">
+      <h3>Terminais isolados e matrizes intercambiáveis</h3><p>Alicates com catraca para pré-isolados, matrizes intercambiáveis, desencapadores e cortadores de cabo.</p>
+      <a class="link" href="https://wa.me/5511971176664?text=Ol%C3%A1%2C%20quero%20ajuda%20com%20alicates%20para%20terminais%20isolados%20e%20matrizes%20intercambi%C3%A1veis">Pedir indicação ↗</a></div></div>
+  </div>
+</div></section>
+
+<section class="mist" id="aplicacoes"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Aplicações</div>
+    <h2>Comece pelo trabalho que você faz.</h2>
+  </div>
+  <div class="apps">
+    <div><span>→</span>Fábricas e indústrias</div>
+    <div><span>→</span>Automação e controle</div>
+    <div><span>→</span>Conectores Harting, Deutsch, Amphenol e outros</div>
+    <div><span>→</span>Automotiva de alta performance</div>
+    <div><span>→</span>Indústria naval e aeronáutica</div>
+    <div><span>→</span>Solar fotovoltaica</div>
+    <div><span>→</span>Chicotes e montagem eletrônica</div>
+    <div><span>→</span>Máquinas agrícolas</div>
+    <div><span>→</span>Drones profissionais e agrícolas</div>
+    <div><span>→</span>Veículos pesados e locomotivas diesel/elétricas</div>
+    <div><span>→</span>Instalações elétricas gerais e painéis</div>
+    <div><span>→</span>Baterias e cabos de potência</div>
+    <div><span>→</span>Hidráulica e fluidos com a linha PEX</div>
+  </div>
+</div></section>
+
+<section id="parceiros"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Trabalhe com a IWISS Brasil</div>
+    <h2>Escolha como trabalhar com a gente.</h2>
+    <p>Do profissional que compra uma ferramenta ao distribuidor regional com pedidos recorrentes.</p>
+  </div>
+  <div class="grid g3">
+    <div class="tile mist"><h3>Revenda e distribuição</h3><p>Tabela de atacado, pedido mínimo acessível e material de venda para lojas de materiais elétricos e distribuidores regionais.</p><a class="link" href="mailto:comercial@iwiss.com.br?subject=Quero%20ser%20revendedor%20IWISS">Pedir tabela de revenda ↗</a></div>
+    <div class="tile mist"><h3>Empresas e indústrias</h3><p>Orçamentos com CNPJ para montadoras de chicotes, manutenção industrial, integradores solares e oficinas.</p><a class="link" href="mailto:comercial@iwiss.com.br?subject=Or%C3%A7amento%20IWISS%20para%20empresa">Pedir orçamento ↗</a></div>
+    <div class="tile mist"><h3>Profissionais</h3><p>Compre com nota fiscal e envio rápido pela nossa loja oficial no Mercado Livre.</p><a class="link" href="https://www.mercadolivre.com.br/pagina/iwiss" target="_blank" rel="noopener">Ir para a loja oficial ↗</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="catalogo" style="padding:0"><div class="wrap">
+  <div><h2>Conheça a conexão. Encontre a ferramenta.</h2><p>Baixe o catálogo completo com códigos, bitolas e matrizes de cada ferramenta.</p></div>
+  <a class="btn" href="https://drive.google.com/file/d/1USWSrDRipsRo4fU5izo9BgZNAvWzgWrB/view" target="_blank" rel="noopener">Baixar catálogo (PDF) ↓</a>
+</div></section>
+
+<section id="downloads" class="mist"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Downloads</div>
+    <h2>Materiais técnicos gratuitos.</h2>
+    <p>Guias para conferir a qualidade da crimpagem e escolher a bitola certa. Baixe, imprima e deixe na bancada.</p>
+  </div>
+  <div class="grid g3">
+    <div class="card"><div class="ph dl"><img src="img/dl-IWISS-Inspecao-Visual-Terminais-Crimpados.webp" alt="Inspeção visual de terminais crimpados" loading="lazy"></div><div class="bd"><h3>Inspeção visual de terminais crimpados</h3><p>Pôster com exemplos de crimpagem aprovada e reprovada, medição de altura e preparo do fio. Linhas automotiva e industrial.</p><a class="link" href="downloads/IWISS-Inspecao-Visual-Terminais-Crimpados.pdf" download>Baixar PDF (1,6 MB) ↓</a></div></div>
+    <div class="card"><div class="ph dl"><img src="img/dl-IWISS-Guia-de-Qualidade-de-Crimpagem.webp" alt="Guia de qualidade de crimpagem" loading="lazy"></div><div class="bd"><h3>Guia de qualidade de crimpagem</h3><p>Crimpagem correta e incorreta do condutor e da isolação, com os testes de altura e de dobra.</p><a class="link" href="downloads/IWISS-Guia-de-Qualidade-de-Crimpagem.pdf" download>Baixar PDF (0,7 MB) ↓</a></div></div>
+    <div class="card"><div class="ph dl"><img src="img/dl-IWISS-Tabela-Condutores-AWG-x-mm.webp" alt="Tabela de condutores AWG x mm²" loading="lazy"></div><div class="bd"><h3>Tabela de condutores AWG x mm²</h3><p>Equivalência entre bitolas AWG/MCM e o padrão métrico, com diâmetro, seção e corrente máxima.</p><a class="link" href="downloads/IWISS-Tabela-Condutores-AWG-x-mm.pdf" download>Baixar PDF (0,6 MB) ↓</a></div></div>
+  </div>
+</div></section>
+
+<section id="distribuidores"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Onde comprar</div>
+    <h2>Lojas oficiais e distribuidores.</h2>
+    <p>Compre direto da IWISS Brasil ou de um parceiro autorizado na sua região.</p>
+  </div>
+  <h3 class="sub">Lojas oficiais</h3>
+  <div class="stores">
+    <a class="store" href="https://www.mercadolivre.com.br/pagina/iwiss" target="_blank" rel="noopener"><small>Loja oficial</small><h3>IWISS Brasil no Mercado Livre</h3><p>Linha IWISS e iCrimp com nota fiscal e envio para todo o Brasil</p><span class="btn">Comprar no Mercado Livre ↗</span></a>
+  </div>
+  <h3 class="sub">Distribuidores regionais</h3>
+  <div class="mapa">
+    <svg viewBox="0 0 600 616" role="img" aria-label="Mapa do Brasil por região">
+      <path data-reg="N" d="M4.5,195.7 21.9,203.8 56.8,211.9 81.8,225.4 113.9,239.5 113.8,240.2 110.1,242.5 107.4,245.6 105.4,246.6 103.2,246.3 102.8,247.4 101.9,247.1 101.4,248.3 99.3,249.1 97.8,250.7 97.3,252.4 94.8,251.3 92.1,251.8 89.3,256.3 84.6,258.7 82.0,259.2 81.4,257.0 77.8,257.1 71.2,255.8 66.4,256.6 63.4,255.7 57.7,258.1 55.8,257.6 54.3,255.9 53.0,257.0 53.0,238.4 54.2,237.5 53.3,234.2 53.9,234.5 54.9,232.2 53.4,232.4 47.2,238.3 44.7,239.2 44.0,240.7 29.2,241.2 29.7,238.0 27.9,237.3 28.1,235.1 26.5,233.2 21.1,231.9 13.5,231.9 15.5,229.2 16.7,228.8 17.7,225.3 16.3,224.0 14.8,220.8 12.3,219.4 12.5,217.2 10.8,217.1 10.5,216.2 8.6,215.1 7.2,210.0 5.0,208.2 5.2,207.4 6.1,207.6 6.3,206.2 4.2,205.2 1.7,202.7 2.8,201.3 2.1,199.4 3.5,199.9 6.1,198.7 4.5,195.7Z"></path>
+      <path data-reg="NE" d="M588.3,222.7 593.1,224.1 590.8,228.4 590.0,229.5 584.9,235.9 583.1,237.0 579.5,242.4 576.1,245.5 574.2,249.1 573.3,247.6 571.6,247.8 570.7,245.3 569.2,245.4 566.3,243.4 565.1,240.8 561.4,239.5 558.6,237.5 556.1,237.0 554.1,235.4 553.0,235.5 548.5,232.4 546.7,232.0 546.1,230.6 548.3,228.2 550.1,227.8 552.2,225.1 552.4,223.8 553.4,223.2 554.3,225.3 555.2,225.7 557.5,224.9 557.8,225.9 560.2,226.9 561.4,229.2 562.0,228.8 562.5,229.8 563.4,229.2 565.7,231.5 567.0,229.7 569.6,229.8 571.0,230.8 573.6,228.8 576.8,228.1 576.1,227.1 578.3,225.9 578.3,224.7 579.2,224.1 583.3,223.0 584.0,224.1 588.3,222.7Z"></path>
+      <path data-reg="N" d="M102.9,48.8 103.9,54.0 105.7,54.4 106.6,56.2 106.8,65.2 110.3,64.2 118.5,71.6 122.0,71.6 122.3,70.9 123.9,70.8 125.2,68.8 129.7,67.6 131.1,69.6 129.6,72.2 130.4,73.3 132.1,72.4 132.3,70.7 133.6,68.9 135.8,69.0 136.2,65.8 137.0,65.3 138.2,66.0 139.2,64.2 140.6,64.1 141.5,62.8 142.4,64.2 147.8,59.5 148.5,59.9 147.7,61.6 148.7,62.1 149.2,60.4 152.4,58.1 152.9,53.1 153.9,52.3 156.2,52.6 158.3,51.3 158.9,51.8 159.6,50.3 162.6,49.9 163.4,48.7 164.7,49.6 166.9,49.3 168.7,51.8 171.5,51.8 173.5,53.0 173.3,56.6 172.0,58.5 174.6,60.9 176.0,65.8 177.1,66.4 177.5,68.2 176.9,69.9 177.3,71.2 176.1,72.6 176.2,75.5 177.5,77.6 177.8,82.1 180.5,86.3 180.5,88.3 181.4,88.8 179.6,91.7 179.8,93.7 178.1,95.0 176.9,94.3 176.5,95.5 183.7,101.2 185.8,105.6 187.5,105.3 189.8,106.2 192.3,108.4 191.3,106.2 190.1,105.5 190.6,104.9 189.9,104.1 191.2,100.3 190.6,98.3 191.3,95.5 192.4,94.0 196.1,92.4 196.2,91.4 200.7,92.3 200.9,93.4 203.1,95.6 203.3,97.1 204.6,97.7 206.6,97.3 207.4,95.7 210.0,95.0 208.6,91.6 210.3,88.2 210.2,86.9 211.3,85.8 214.2,79.4 231.5,79.4 231.9,89.0 234.1,90.4 234.4,94.3 238.5,97.5 238.6,99.7 240.3,101.6 241.3,101.4 242.7,102.9 244.9,101.0 245.6,101.9 245.2,104.5 245.8,105.6 247.9,106.3 248.5,107.3 249.6,107.3 250.1,108.7 251.2,108.3 252.4,109.6 254.3,110.0 254.4,110.7 257.9,110.7 257.9,111.4 259.4,112.1 259.8,113.7 262.6,115.3 264.5,115.4 263.9,117.7 265.3,118.4 267.6,117.3 269.3,117.9 274.1,115.5 272.3,118.2 269.8,119.3 268.6,121.8 269.5,122.3 241.2,185.5 237.9,189.2 238.6,192.5 242.0,196.0 243.1,199.5 241.9,201.1 242.1,203.7 239.4,207.1 240.8,211.7 240.4,214.8 238.8,217.4 239.2,219.2 238.5,220.8 240.2,221.0 239.2,222.0 190.6,222.3 188.6,220.5 187.7,221.5 186.8,221.2 186.4,223.1 184.5,223.5 183.8,222.3 182.4,222.3 181.4,219.0 180.2,218.8 180.0,219.7 179.2,219.3 178.7,215.8 177.2,215.0 176.3,215.7 175.7,214.2 173.8,212.4 173.7,211.1 171.4,209.5 159.6,209.2 157.3,214.7 155.8,214.2 154.7,214.9 154.2,217.4 155.0,218.8 154.6,219.3 154.0,218.9 153.4,221.0 151.8,221.1 151.5,224.8 149.1,225.4 148.9,224.3 144.5,225.7 141.0,225.3 139.8,226.1 139.6,229.5 137.1,232.3 135.8,232.2 134.8,229.5 132.7,230.8 131.8,230.4 132.0,232.8 129.5,232.0 126.5,234.7 123.8,232.0 117.1,231.9 117.4,233.3 115.7,235.4 111.5,237.3 111.1,238.3 81.8,225.4 56.8,211.9 21.9,203.8 4.5,195.7 5.7,194.3 5.3,192.9 6.9,190.2 11.3,187.5 13.5,187.2 14.7,186.0 15.1,184.6 13.0,180.4 13.2,178.6 14.4,176.1 17.3,172.7 17.4,169.7 18.8,166.7 18.5,165.0 19.6,164.1 22.4,163.2 22.7,162.3 26.1,160.4 26.3,159.3 30.0,158.0 33.8,154.8 35.8,154.1 37.3,154.6 37.8,154.0 38.0,155.0 39.0,154.0 39.7,154.3 39.5,153.7 42.4,153.8 43.1,152.7 44.1,152.6 44.1,153.3 44.9,152.7 47.3,152.7 47.3,152.1 48.1,152.7 50.1,149.5 52.1,149.8 52.5,148.6 52.9,149.6 54.1,148.8 54.8,149.7 55.8,148.7 57.3,149.6 57.5,148.9 57.9,151.2 58.5,151.0 59.4,152.4 60.8,150.8 61.8,152.2 63.0,151.4 70.7,107.1 71.6,105.2 71.1,103.0 71.6,101.4 71.3,99.3 69.7,98.2 68.1,95.4 69.1,93.6 68.3,91.5 63.6,88.8 61.6,86.5 61.8,74.7 65.3,74.5 67.3,73.0 68.4,73.6 70.3,72.0 72.2,73.9 73.1,73.3 73.1,74.0 74.6,74.0 74.7,73.3 75.9,73.3 74.8,72.0 75.6,69.7 73.6,66.8 68.4,66.1 67.2,66.6 66.8,65.8 64.8,66.4 64.9,56.4 68.0,56.2 69.3,55.3 71.7,56.4 90.5,56.3 88.8,54.7 89.7,52.6 90.8,52.3 91.6,53.6 93.8,54.7 96.4,51.4 98.7,51.6 99.9,49.6 101.9,48.1 102.9,48.8Z"></path>
+      <path data-reg="N" d="M347.9,17.5 349.1,21.4 350.6,22.2 350.4,30.1 351.6,35.5 354.2,42.0 354.0,44.3 354.8,44.0 355.4,45.0 356.3,49.8 360.2,48.9 361.6,50.7 363.4,55.1 365.6,55.3 368.2,56.7 368.9,60.2 368.6,64.7 367.8,66.1 367.9,67.9 365.6,71.2 365.6,72.5 360.8,73.7 358.5,78.7 356.8,80.6 352.8,82.5 350.5,84.9 348.5,85.4 341.4,95.9 341.1,100.4 339.5,101.8 337.7,101.4 337.2,102.0 336.8,101.2 335.5,103.0 334.7,101.6 331.5,101.1 330.1,100.1 330.4,97.4 329.6,96.6 328.4,97.0 329.0,95.1 328.6,92.8 326.8,92.8 325.9,90.8 326.0,88.3 323.6,85.9 322.3,85.8 318.7,77.5 319.7,72.8 315.1,68.9 314.3,65.8 315.2,65.3 314.8,64.0 313.2,64.4 313.1,62.4 311.4,62.5 311.4,61.4 311.2,61.9 310.4,61.0 310.2,61.7 309.1,61.1 308.4,61.6 306.0,59.6 304.8,60.1 303.9,57.7 303.2,57.9 301.4,56.1 294.8,55.6 294.6,52.5 293.7,51.0 294.5,48.8 292.8,45.3 294.8,44.6 295.7,45.0 296.0,46.9 296.9,46.7 299.5,48.7 303.2,49.2 306.5,48.4 307.1,47.3 308.9,47.0 309.6,46.0 310.3,46.4 309.9,47.1 313.1,48.0 314.3,47.9 316.2,46.4 317.8,47.8 317.1,48.5 317.0,48.9 317.3,49.4 317.6,48.7 319.8,48.6 322.2,49.4 328.1,43.9 328.1,42.0 330.7,37.7 331.5,33.5 333.6,31.5 337.7,23.9 339.6,22.4 340.3,20.7 341.9,19.8 343.4,13.8 344.3,13.8 347.9,17.5Z"></path>
+      <path data-reg="NE" d="M530.1,218.6 531.0,220.8 534.0,221.3 535.2,222.3 537.6,222.2 539.0,223.3 539.5,225.0 540.3,225.1 541.4,222.6 542.6,223.3 541.8,224.6 542.4,225.5 545.2,225.8 544.9,227.7 546.7,232.0 549.8,233.3 549.1,234.9 549.9,235.6 549.1,236.7 550.3,238.3 549.8,239.9 550.4,240.7 552.3,241.2 553.8,246.4 551.9,247.9 552.6,249.2 552.6,252.1 549.8,253.3 548.9,252.4 546.5,252.4 546.3,255.6 548.1,257.2 548.8,259.6 550.1,260.1 550.1,263.2 551.8,263.7 552.6,265.1 554.5,265.9 555.1,265.2 557.1,265.6 559.8,264.0 555.5,272.7 549.0,282.7 544.5,287.7 542.3,288.7 540.9,288.5 541.2,287.2 540.4,287.4 539.8,289.0 535.6,291.9 535.1,293.0 535.1,294.3 536.0,294.5 536.2,295.6 535.5,297.3 536.2,298.6 535.0,299.1 534.6,300.2 535.6,303.3 533.5,315.4 535.5,330.4 536.7,333.6 534.3,339.8 534.4,341.7 533.6,342.5 532.4,347.7 532.8,349.9 531.3,354.2 531.6,360.7 532.5,362.4 530.4,365.3 527.8,366.5 525.9,368.8 524.3,372.8 515.9,367.0 515.3,366.1 516.6,365.0 515.9,363.1 512.3,360.5 511.4,358.6 509.8,358.0 511.0,356.0 510.6,352.5 511.8,349.7 515.0,350.0 515.4,348.5 514.0,348.2 515.1,344.9 516.9,344.9 516.7,344.1 517.8,342.5 518.3,343.0 519.4,340.7 520.6,340.3 520.3,339.7 521.5,337.6 520.6,335.8 519.2,335.8 518.0,334.2 516.7,334.3 515.8,332.7 513.6,333.0 512.3,331.9 510.7,332.7 508.6,330.6 507.6,331.3 506.9,330.3 505.9,331.0 504.6,330.3 501.9,332.2 499.0,331.8 498.6,327.9 491.9,321.6 489.9,322.8 487.4,323.0 486.2,321.4 484.8,322.0 482.1,321.0 482.2,320.4 477.8,318.2 474.5,315.4 470.9,314.5 467.0,315.7 465.5,317.1 464.8,316.1 460.2,314.6 460.3,312.5 461.7,309.6 455.1,307.9 449.8,309.6 445.7,312.1 445.5,313.4 442.6,315.0 441.9,316.1 440.0,316.0 436.2,319.3 434.5,319.2 432.2,321.8 428.6,322.2 426.8,324.2 426.1,323.1 427.2,322.7 428.4,319.5 427.1,317.4 427.8,316.8 427.5,315.0 428.3,312.8 427.7,310.9 428.9,310.8 429.3,309.8 427.0,307.3 423.9,305.8 424.7,304.5 423.8,303.4 424.4,301.9 423.6,301.1 424.5,300.6 424.0,299.3 425.5,297.8 424.3,297.4 424.8,295.8 424.2,295.3 427.3,292.9 423.9,294.0 423.1,293.3 423.0,290.1 423.8,288.7 426.0,287.9 426.2,287.2 423.3,287.7 423.9,285.9 423.7,282.0 425.5,281.1 425.6,280.4 424.0,280.5 424.0,279.4 422.6,278.1 423.0,277.5 422.2,277.3 421.9,273.4 423.0,272.1 425.3,271.2 422.2,270.7 423.0,269.1 422.2,268.8 423.4,267.9 423.1,266.9 426.7,267.0 420.6,265.1 418.5,261.5 420.7,260.0 421.9,256.9 423.6,255.5 424.1,253.1 425.0,252.6 424.7,251.5 426.9,250.7 430.5,248.1 430.6,247.0 431.9,246.6 432.5,245.4 432.1,243.7 434.0,242.9 437.1,248.3 436.3,249.2 436.5,251.0 439.4,254.2 442.0,254.5 444.2,255.8 448.2,253.2 448.2,252.0 449.6,251.1 450.7,251.5 453.3,249.9 454.4,251.1 456.3,251.2 457.3,250.4 457.9,247.8 459.6,247.9 461.9,242.5 463.1,242.4 463.5,241.3 462.8,239.8 463.7,238.7 461.7,237.5 460.7,234.1 461.9,232.4 466.2,229.6 469.4,232.1 471.8,231.3 474.0,231.9 474.4,233.6 477.2,235.2 477.9,233.8 481.3,233.2 485.1,230.0 491.3,229.3 493.0,225.7 495.8,224.8 498.2,220.9 502.3,220.8 502.2,221.5 503.5,222.1 503.7,223.0 505.3,222.8 507.0,227.0 509.1,227.9 507.5,232.6 509.8,233.1 512.2,232.1 512.9,231.0 514.2,231.0 515.5,226.4 517.3,227.2 519.9,226.2 521.2,224.4 520.9,222.8 524.3,222.1 524.0,220.1 528.3,218.2 530.1,218.6Z"></path>
+      <path data-reg="NE" d="M519.0,128.3 530.7,134.4 533.3,137.1 534.6,137.1 539.6,141.5 542.6,142.0 544.2,144.8 549.5,150.5 553.3,152.9 556.0,156.5 560.0,157.7 561.1,159.7 555.2,161.2 551.2,170.2 548.5,173.0 548.4,173.9 549.0,173.9 547.2,177.3 545.1,179.5 543.9,179.0 542.9,179.5 540.9,182.6 540.6,184.3 541.7,184.3 541.9,184.6 540.4,186.2 539.5,189.1 540.4,190.5 538.1,192.5 538.1,193.8 539.6,194.7 539.3,196.9 540.2,196.9 541.6,198.5 540.8,200.8 539.9,201.2 539.8,202.8 535.4,205.9 535.0,207.2 534.3,206.7 533.1,207.4 532.5,205.3 529.9,204.4 530.3,203.5 529.7,202.4 524.4,198.8 515.5,200.7 514.4,199.8 510.9,200.1 511.8,195.8 513.1,194.0 512.8,191.8 513.7,190.8 512.7,191.0 512.0,189.7 508.1,188.5 507.2,186.2 507.4,183.3 505.5,178.8 506.0,177.7 505.0,173.0 505.6,172.1 504.9,169.0 505.2,165.2 502.1,163.1 500.3,160.3 500.9,158.9 500.3,158.5 501.4,157.1 500.4,155.6 502.7,149.3 501.9,148.6 502.3,147.3 500.2,147.2 500.7,145.7 499.5,143.9 500.4,142.1 498.9,141.6 498.4,139.8 499.5,138.6 497.6,136.7 500.2,132.2 500.2,130.9 499.2,129.6 510.3,128.4 511.7,127.5 519.0,128.3Z"></path>
+      <path data-reg="SE" d="M508.3,412.1 504.7,419.4 502.7,418.1 499.8,418.4 493.1,416.6 493.2,412.6 490.7,410.9 491.8,409.0 491.0,408.6 491.9,406.4 491.0,404.7 492.5,402.1 498.2,401.8 499.4,398.0 501.3,397.1 501.5,393.7 503.5,392.1 503.4,390.8 504.8,390.6 505.5,388.0 504.9,385.4 503.1,383.9 503.8,382.7 501.5,380.9 500.4,380.8 500.5,379.9 502.0,379.9 502.6,380.6 505.3,380.2 504.9,378.2 503.3,377.2 503.7,374.5 501.3,374.3 501.9,373.7 501.6,372.2 503.2,370.0 505.7,369.0 507.5,369.8 505.6,367.1 505.9,366.9 507.0,366.6 508.6,367.7 511.3,365.6 515.9,367.0 524.4,372.6 523.4,375.2 523.1,380.6 524.0,387.9 522.2,393.3 519.5,394.8 517.2,398.1 516.3,402.3 515.7,403.4 514.8,403.4 515.2,404.1 512.8,408.9 512.3,408.7 509.7,412.1 509.5,411.3 508.3,412.1Z"></path>
+      <path data-reg="CO" d="M364.6,279.2 363.5,281.1 364.1,281.6 362.4,283.5 362.6,286.0 368.3,288.0 376.6,292.8 377.1,289.5 378.6,286.7 380.4,285.2 381.1,287.0 382.6,287.8 384.6,285.5 386.3,287.3 386.3,288.3 388.3,289.5 388.5,293.5 389.7,290.5 390.7,293.1 394.8,290.8 394.9,293.3 396.2,293.1 396.5,292.2 398.0,293.5 400.1,293.4 402.4,295.9 403.2,294.3 402.5,291.8 403.0,290.2 404.1,290.5 404.1,291.4 405.4,291.4 406.2,293.1 406.9,292.1 408.4,292.7 409.2,291.6 410.4,291.8 413.0,290.6 416.5,288.0 421.0,288.0 421.6,285.7 422.3,286.4 422.4,288.4 426.2,287.2 426.0,287.9 423.8,288.7 423.0,290.1 423.5,290.8 422.9,292.4 423.7,294.0 427.3,292.9 424.2,295.3 424.8,295.8 424.3,297.4 425.5,297.8 424.0,299.3 424.5,300.6 423.6,301.1 424.4,301.9 423.8,303.4 424.7,304.5 423.9,305.8 427.0,307.3 429.3,309.8 428.9,310.8 427.7,310.9 428.3,312.8 427.5,315.0 427.8,316.8 426.6,319.0 423.6,318.9 423.0,317.1 420.3,315.4 419.3,316.7 420.3,320.9 418.4,321.4 414.9,320.2 413.8,321.0 414.4,321.8 413.6,323.7 415.2,325.1 413.8,327.0 413.5,328.8 414.9,329.8 415.6,334.0 411.4,335.2 410.5,334.6 409.4,336.0 407.8,336.4 407.0,335.6 407.0,333.9 407.9,331.8 407.9,329.4 406.3,328.7 406.3,327.9 394.5,327.9 393.8,331.2 394.3,331.7 393.1,333.3 393.6,334.9 393.2,336.6 408.1,336.8 407.3,337.9 407.8,339.4 405.7,343.7 408.9,346.3 409.7,350.1 410.8,351.3 407.3,354.2 406.0,357.0 404.9,356.8 404.5,358.7 405.2,359.9 407.7,359.8 408.6,361.2 407.0,364.7 408.4,368.2 404.6,371.0 404.1,370.5 403.0,371.9 403.2,372.6 398.2,375.2 397.8,374.3 395.7,374.1 393.5,372.6 392.7,373.4 390.2,373.3 388.9,372.4 385.0,373.3 383.2,372.2 381.1,373.9 380.6,373.4 379.1,373.8 378.4,375.6 376.5,377.5 374.1,375.1 373.7,375.9 372.4,376.1 372.5,376.8 370.3,377.4 366.8,376.8 365.8,377.9 362.3,378.3 359.3,382.1 358.8,384.7 356.7,385.3 354.6,387.7 353.7,389.8 354.2,391.0 351.3,389.4 350.4,388.0 347.9,387.4 345.4,385.7 341.8,385.3 337.5,382.6 335.3,382.3 333.8,380.7 331.5,380.4 329.7,378.2 328.1,377.7 325.1,378.2 322.6,377.4 321.9,375.9 325.0,372.8 322.1,372.0 320.9,372.9 319.8,372.2 319.1,368.6 320.2,368.1 320.3,367.1 318.8,363.6 317.7,362.8 317.6,360.0 318.3,357.6 318.0,356.3 320.5,352.7 321.2,349.3 322.1,349.4 322.4,348.5 324.6,347.5 325.2,345.7 325.7,345.9 325.3,345.1 327.0,344.2 327.4,343.1 326.1,342.0 326.2,340.6 328.2,339.9 328.6,338.0 331.6,336.9 332.7,334.1 336.4,334.0 337.4,332.8 338.4,333.0 340.2,330.2 340.0,328.5 340.7,328.7 341.1,327.7 341.9,322.9 343.6,321.1 346.6,319.6 348.1,320.6 350.5,318.7 352.3,312.6 351.8,310.9 352.2,308.9 353.0,306.1 354.3,305.7 353.7,300.1 354.8,299.4 355.4,296.9 357.8,293.4 357.7,289.5 359.0,288.1 359.7,283.9 361.4,281.3 364.6,279.2Z"></path>
+      <path data-reg="NE" d="M411.7,226.4 412.4,225.2 412.5,225.1 412.4,224.7 413.1,224.1 412.8,223.5 414.0,223.0 414.0,219.1 415.8,216.7 415.6,216.0 419.6,214.7 420.8,210.7 420.4,209.4 418.7,208.0 414.6,209.0 412.7,210.7 412.0,210.5 409.0,206.8 408.9,205.9 407.9,205.4 407.9,204.3 407.2,203.6 406.9,204.2 406.2,202.2 405.5,202.3 405.0,200.8 403.7,200.8 405.3,199.7 405.1,198.5 403.7,198.1 402.8,198.7 401.3,197.1 401.8,196.1 402.9,196.2 404.6,193.5 405.1,188.7 406.9,182.4 405.1,170.7 401.4,168.4 399.8,168.3 399.2,166.5 394.7,166.5 391.9,165.0 389.3,165.6 388.2,167.7 387.1,167.2 386.0,167.9 400.7,155.8 402.3,156.2 403.4,155.4 405.5,151.6 407.0,150.5 407.8,147.4 411.4,144.3 412.1,139.7 413.5,138.4 413.6,136.8 415.5,135.7 416.1,133.6 416.9,133.2 416.5,132.8 417.6,132.3 418.1,130.4 417.6,129.0 419.2,128.3 417.8,126.0 420.2,124.8 420.4,123.5 421.6,123.4 421.7,120.9 420.8,120.9 421.3,118.9 422.2,119.0 423.7,117.5 424.7,112.5 423.0,111.4 425.6,110.0 425.9,108.4 425.2,106.8 426.3,104.6 425.4,103.7 425.6,102.9 426.8,102.4 427.1,101.4 427.3,102.0 427.7,100.3 428.5,100.1 428.1,100.7 428.6,101.3 428.1,101.5 428.0,101.9 428.8,101.5 428.7,103.1 430.3,100.0 430.4,100.9 429.3,102.1 430.0,101.7 429.4,102.8 430.2,102.6 429.7,103.4 430.1,103.8 430.7,101.9 431.0,102.8 430.4,103.8 431.3,103.7 431.9,101.4 432.8,101.5 431.8,103.1 432.6,103.5 432.5,104.2 432.2,104.3 432.1,104.4 432.0,104.8 432.5,104.3 432.6,104.6 432.8,104.8 432.5,104.9 431.9,105.3 432.5,105.0 432.2,105.7 433.6,105.1 434.3,103.4 434.2,104.2 435.1,103.5 434.7,103.9 434.6,104.5 434.8,104.9 435.5,104.0 435.2,105.0 435.4,105.3 435.1,105.7 435.3,105.8 436.9,103.9 435.7,106.1 436.3,107.5 435.7,107.7 436.4,107.9 436.3,106.4 436.8,105.9 436.6,106.7 437.0,107.0 437.0,106.0 437.9,105.5 437.5,105.0 438.1,105.0 437.7,104.3 438.3,104.3 438.7,106.0 437.2,106.9 437.4,107.4 437.9,106.7 437.4,108.0 438.0,106.8 438.2,107.5 438.2,106.8 438.6,107.1 437.4,110.0 437.8,110.9 438.4,108.8 439.4,109.1 441.0,106.6 441.2,107.7 441.2,106.6 441.6,105.8 441.6,105.7 441.5,105.5 441.5,105.4 441.4,105.4 441.6,105.0 441.7,105.1 441.6,106.0 441.6,107.1 441.8,107.3 441.7,107.4 441.7,107.4 441.8,107.3 441.8,107.1 441.6,106.9 442.0,107.0 442.1,106.8 442.1,106.5 442.1,106.5 442.1,106.4 442.1,106.5 442.2,107.2 442.0,107.5 442.2,107.3 442.2,107.1 442.2,106.9 442.3,106.9 443.8,107.4 444.0,106.8 444.1,107.0 443.9,107.1 443.9,107.2 443.9,107.3 444.0,107.5 446.0,105.9 445.8,107.0 445.0,106.9 444.7,109.0 445.5,109.2 445.9,108.4 446.5,109.2 446.2,109.7 446.6,109.3 446.4,108.5 446.8,108.2 446.7,109.0 446.8,109.2 447.7,108.0 447.4,109.0 448.1,108.2 448.6,109.2 448.4,109.8 447.7,109.4 446.4,109.9 446.1,110.4 446.9,110.9 446.4,111.1 446.4,111.1 446.9,111.0 446.9,110.9 446.6,110.5 447.8,111.0 446.0,112.2 447.6,112.0 448.3,111.0 448.5,111.8 448.4,110.7 449.3,111.0 448.7,111.9 448.7,112.4 449.3,112.7 448.6,112.8 449.5,112.9 449.7,111.9 449.6,112.9 450.3,112.5 449.3,113.5 450.4,113.2 451.0,114.2 450.5,114.4 451.3,115.3 450.8,115.9 450.8,117.3 452.4,118.5 453.0,120.4 452.1,121.6 453.4,123.0 458.0,121.4 458.0,122.2 457.3,122.0 456.8,122.4 459.0,122.7 458.7,124.1 460.6,121.2 461.6,120.5 462.2,121.0 462.5,119.6 464.2,118.5 466.1,120.9 467.8,120.2 470.8,121.0 476.8,123.9 477.5,123.9 478.3,125.3 477.5,123.8 478.0,123.9 481.5,126.3 485.4,125.6 485.5,125.6 485.4,125.9 485.6,126.1 488.1,125.9 488.5,127.0 488.7,126.4 491.5,126.4 490.9,128.9 491.9,130.3 489.8,133.8 487.1,135.0 487.3,135.8 485.7,137.7 481.9,138.5 481.2,137.9 478.5,141.5 478.7,143.3 477.8,145.2 473.8,150.3 474.2,152.5 475.9,154.2 474.3,157.5 474.8,158.2 474.4,159.1 475.8,161.4 476.7,165.3 476.3,167.8 472.1,172.4 472.5,179.0 475.6,181.8 476.2,183.5 474.8,188.7 473.6,190.0 469.9,190.2 467.2,191.4 462.7,189.2 459.5,190.3 457.9,190.1 457.3,191.1 456.6,190.8 456.8,191.6 454.4,193.9 453.7,195.8 449.8,197.5 447.9,200.1 445.9,199.6 444.3,201.3 438.0,203.1 436.2,204.5 434.9,207.5 434.3,212.1 433.1,213.6 431.1,218.9 431.5,219.3 428.9,222.0 428.0,224.3 429.5,228.4 429.5,230.8 430.6,231.4 431.2,233.0 430.3,234.3 430.3,240.3 428.7,245.3 427.9,245.3 427.5,244.0 425.4,244.6 424.7,243.9 422.3,243.9 421.0,242.0 420.4,238.5 418.1,237.0 419.7,234.2 419.4,233.1 418.4,232.8 417.8,231.6 416.3,231.9 415.0,230.1 415.4,228.6 413.8,227.6 413.9,226.5 411.7,226.4ZM443.6,104.8 443.7,103.7 444.9,103.8 445.5,104.6 444.7,104.5 443.4,105.8 442.7,104.7 443.6,104.8ZM432.8,104.1 433.4,103.7 433.5,102.1 433.8,101.1 434.0,101.9 433.5,102.8 433.7,103.1 433.4,104.0 433.4,104.2 433.5,104.8 433.4,104.9 432.5,105.0 432.9,104.8 432.7,104.5 432.9,104.3 432.8,104.1Z"></path>
+      <path data-reg="SE" d="M453.6,308.1 461.7,309.6 460.3,312.5 460.2,314.6 464.8,316.1 465.5,317.1 467.0,315.7 470.9,314.5 474.5,315.4 477.8,318.2 482.2,320.4 482.1,321.0 484.8,322.0 486.2,321.4 487.4,323.0 489.9,322.8 491.9,321.6 498.6,327.9 499.0,331.8 501.9,332.2 504.6,330.3 505.9,331.0 506.9,330.3 507.6,331.3 508.5,330.5 510.7,332.7 512.3,331.9 513.6,333.0 515.8,332.7 516.7,334.3 518.0,334.2 519.2,335.8 520.6,335.8 521.5,337.6 520.3,339.7 520.6,340.3 519.4,340.7 518.3,343.0 517.8,342.5 516.7,344.1 516.9,344.9 515.1,344.9 514.0,348.2 515.4,348.5 515.0,350.0 512.0,349.6 510.6,352.5 511.0,356.0 509.8,358.0 511.4,358.6 512.3,360.5 515.9,363.1 516.6,365.0 515.3,366.1 515.9,367.0 511.3,365.6 508.6,367.7 507.0,366.6 505.9,366.9 507.5,369.8 505.7,369.0 503.2,370.0 501.6,372.2 501.9,373.7 501.3,374.3 503.7,374.5 503.3,377.2 504.9,378.2 505.3,380.2 502.6,380.6 502.0,379.9 500.5,379.9 500.4,380.8 501.5,380.9 503.8,382.7 503.0,383.5 505.2,386.1 504.9,390.4 504.5,391.1 503.4,390.8 503.5,392.1 501.5,393.7 501.3,397.1 499.4,398.0 498.2,401.8 492.5,402.1 492.2,403.5 491.2,404.1 491.9,405.7 491.0,408.6 491.8,409.0 489.2,413.6 486.5,414.2 487.6,415.2 485.7,417.4 486.0,418.6 484.4,421.9 485.0,422.4 483.2,424.4 484.7,425.9 475.4,429.8 472.5,431.9 471.5,432.1 471.6,430.9 469.9,430.5 465.0,431.8 464.7,431.2 462.4,431.9 461.9,431.4 456.9,433.1 454.8,434.6 451.4,434.4 448.3,436.4 447.4,436.1 445.7,437.2 441.8,438.0 437.1,440.7 436.0,439.7 434.9,440.7 434.3,440.7 434.4,439.9 433.0,440.7 433.1,439.5 432.2,439.5 432.6,440.7 430.7,441.8 432.1,441.8 432.3,443.2 431.7,442.9 431.1,443.9 430.6,443.5 429.6,444.2 429.3,443.3 425.8,444.9 425.7,443.9 422.7,444.7 422.1,444.1 422.8,442.4 420.6,441.4 421.9,440.8 421.3,439.4 421.7,438.9 417.8,436.9 416.9,435.2 417.7,433.2 418.8,432.5 416.9,431.6 418.6,430.5 417.4,427.8 418.4,426.7 418.5,425.3 419.3,425.3 420.0,424.3 420.2,422.0 418.6,421.6 417.8,420.3 417.2,421.0 416.3,420.3 412.5,421.3 412.7,420.2 411.7,417.9 410.9,417.6 410.5,414.4 409.0,412.8 409.9,410.4 410.9,410.0 411.2,409.0 410.3,407.1 408.3,405.9 408.2,404.4 409.2,402.3 408.8,401.5 406.0,399.6 405.6,398.3 403.0,399.6 402.0,398.5 399.6,398.8 399.1,400.8 397.8,399.4 397.2,400.8 395.8,401.1 393.8,399.3 393.7,401.1 391.3,400.7 384.9,401.4 384.0,403.1 383.8,405.8 382.7,405.1 382.4,401.5 381.2,401.3 380.2,403.3 378.9,403.7 377.5,400.5 378.4,398.4 375.5,398.6 373.8,397.4 368.7,398.0 365.4,396.9 361.6,396.7 359.8,395.4 357.0,397.4 353.2,398.8 351.8,400.2 351.1,394.6 352.0,392.4 353.0,392.2 352.4,390.7 354.4,390.8 353.7,389.8 354.6,387.7 356.7,385.3 358.8,384.7 359.3,382.1 362.3,378.3 365.8,377.9 366.8,376.8 370.3,377.4 372.5,376.8 372.4,376.1 373.7,375.9 374.1,375.1 376.5,377.5 378.4,375.6 379.1,373.8 380.6,373.4 381.1,373.9 383.2,372.2 385.0,373.3 388.9,372.4 390.2,373.3 392.7,373.4 393.5,372.6 395.7,374.1 397.8,374.3 398.2,375.2 403.2,372.6 403.0,371.9 404.1,370.5 404.6,371.0 408.4,368.2 407.0,364.7 408.6,361.2 407.7,359.8 405.1,359.8 404.5,357.7 404.9,356.8 406.0,357.0 407.3,354.2 410.8,351.3 409.7,350.1 408.9,346.3 405.7,343.7 407.8,339.4 407.3,337.9 408.1,336.1 409.4,336.0 410.5,334.6 411.4,335.2 415.6,334.0 414.9,329.8 413.5,328.8 413.8,327.0 415.2,325.1 413.6,323.7 414.4,321.8 413.9,320.8 414.9,320.2 418.4,321.4 420.3,320.9 419.3,316.7 420.7,315.4 423.0,317.1 423.6,318.9 426.6,319.0 427.4,318.1 427.9,318.5 428.3,320.6 427.2,322.7 426.1,323.1 427.1,324.1 428.6,322.2 432.2,321.8 434.5,319.2 436.2,319.3 440.0,316.0 441.9,316.1 442.6,315.0 445.5,313.4 445.7,312.1 449.8,309.6 453.6,308.1Z"></path>
+      <path data-reg="CO" d="M306.9,366.1 310.8,367.5 312.0,367.0 314.1,367.9 314.8,367.1 320.2,368.0 319.1,368.6 320.3,372.7 322.1,372.0 325.0,372.8 321.9,375.9 322.6,377.4 325.1,378.2 328.5,377.7 331.5,380.4 333.8,380.7 336.3,382.8 337.5,382.6 341.8,385.3 345.4,385.7 350.9,388.3 352.7,390.3 352.9,391.9 352.0,392.4 351.1,394.6 351.8,400.4 350.7,402.8 346.6,404.5 342.8,408.9 342.1,410.8 342.4,413.6 338.4,416.8 338.6,420.2 337.0,422.5 335.4,422.8 335.4,425.9 331.9,429.6 330.3,432.6 321.3,438.2 318.3,441.9 315.9,442.6 312.1,445.4 310.2,451.2 306.4,453.4 304.1,461.6 301.7,463.0 299.4,460.5 295.9,459.0 295.4,459.8 292.5,460.3 291.8,461.4 285.6,461.8 284.3,461.0 284.2,457.5 282.7,456.0 282.9,449.3 281.8,448.6 280.7,443.8 281.5,440.7 279.9,439.1 279.6,436.6 277.9,434.9 272.4,434.8 270.1,433.1 269.7,431.6 268.0,431.9 266.0,434.5 264.9,433.8 262.8,435.2 260.5,433.9 254.7,434.0 251.6,433.2 251.1,431.9 249.7,431.8 248.2,432.8 245.3,431.8 245.1,430.9 246.5,428.5 245.6,428.0 246.5,427.1 246.0,426.3 247.0,425.5 245.7,422.9 247.4,420.0 246.4,419.0 247.5,418.1 247.2,415.3 247.9,413.7 246.3,413.0 247.3,411.9 245.8,411.3 247.3,410.6 246.4,409.3 245.4,409.9 245.2,405.7 243.9,404.7 243.7,402.9 242.7,403.0 243.3,401.9 242.6,401.6 245.8,399.2 246.7,399.5 247.3,398.4 243.2,395.1 248.5,383.6 249.8,383.3 249.5,381.5 248.7,381.5 251.9,371.1 253.5,371.0 251.7,369.4 248.3,360.4 249.6,360.1 250.0,362.8 253.5,365.8 254.7,364.6 259.7,363.1 261.0,361.2 260.7,360.7 262.3,360.0 263.0,357.7 264.5,356.5 265.8,356.9 268.0,356.1 268.9,356.8 273.9,354.2 275.0,354.3 276.6,355.9 281.1,356.9 282.9,359.2 286.4,360.1 288.9,361.9 293.0,361.4 294.7,359.8 297.2,358.9 298.8,359.3 300.3,360.6 300.2,361.5 301.5,362.0 303.4,361.1 304.9,361.3 305.5,359.2 306.8,358.8 310.5,355.2 310.6,362.0 309.0,362.2 307.8,363.4 306.8,365.5 306.9,366.1Z"></path>
+      <path data-reg="CO" d="M209.2,293.2 210.6,290.8 210.4,289.8 213.4,286.9 213.7,282.5 215.7,280.4 216.9,280.3 218.2,278.1 216.4,276.6 215.0,271.4 213.1,270.2 213.0,266.3 215.9,263.2 215.1,258.9 211.6,258.7 210.1,257.9 209.4,258.7 207.7,256.8 191.1,256.8 191.7,253.7 192.3,253.8 192.5,247.8 190.4,243.6 191.8,239.0 190.8,236.8 192.2,235.3 190.7,232.9 191.1,231.6 190.0,231.2 189.9,229.6 191.5,229.3 191.0,226.9 192.4,224.1 190.6,222.3 238.9,222.2 240.2,221.0 238.5,220.8 239.2,219.2 238.8,217.4 240.4,214.8 240.8,211.7 239.4,207.1 242.1,203.7 241.9,201.1 243.1,199.4 245.6,202.3 247.8,209.2 250.6,213.0 250.0,216.2 251.4,221.6 253.9,222.0 254.6,223.6 257.5,224.3 259.8,227.0 259.5,228.3 260.5,229.1 263.2,229.3 264.1,231.8 265.4,231.2 363.6,238.7 361.0,243.3 360.6,246.8 357.8,251.6 358.3,253.1 357.5,254.4 357.7,258.0 355.8,263.8 355.7,265.5 357.0,266.4 356.0,268.6 357.3,270.9 356.6,275.9 357.2,276.3 357.6,279.5 356.3,282.4 357.2,283.0 357.5,285.7 358.2,285.4 357.9,285.8 359.1,285.9 359.4,286.7 357.7,289.5 357.8,293.4 355.4,296.9 354.8,299.4 353.7,300.1 354.3,305.7 353.0,306.1 352.2,308.9 351.8,310.9 352.3,312.6 350.5,318.7 348.1,320.6 346.6,319.6 343.6,321.1 341.9,322.9 341.1,327.7 340.7,328.7 340.0,328.5 340.2,330.2 338.4,333.0 337.4,332.8 336.4,334.0 332.7,334.1 331.6,336.9 328.6,338.0 328.2,339.9 326.2,340.6 326.1,342.0 327.4,343.1 326.9,344.5 325.3,345.1 325.7,345.9 325.2,345.7 324.6,347.5 322.4,348.5 322.1,349.4 321.2,349.3 320.5,352.7 318.0,356.3 317.6,362.5 318.8,363.6 320.2,368.0 314.8,367.1 314.1,367.9 312.0,367.0 310.8,367.5 308.2,366.1 306.9,366.1 308.3,362.6 310.6,362.0 310.5,355.2 306.8,358.8 305.5,359.2 304.8,361.3 303.4,361.1 301.0,362.0 298.8,359.3 297.2,358.9 294.7,359.8 293.0,361.4 288.9,361.9 286.4,360.1 282.9,359.2 281.1,356.9 276.6,355.9 275.0,354.3 273.9,354.2 268.9,356.8 268.0,356.1 265.8,356.9 264.5,356.5 263.0,357.7 262.3,360.0 260.7,360.7 261.0,361.2 259.7,363.1 254.7,364.6 253.5,365.8 250.0,362.8 249.3,359.9 249.0,360.5 247.0,358.7 245.3,359.7 244.5,359.3 242.9,357.6 241.3,357.1 239.2,354.5 238.7,351.4 238.0,350.5 238.0,346.9 238.5,345.1 240.1,343.5 240.3,340.0 239.3,339.9 238.6,340.9 212.1,340.0 211.1,327.5 206.1,321.7 211.0,321.6 210.6,314.0 209.8,313.8 207.3,307.2 207.4,305.8 208.9,304.1 207.2,302.0 207.6,301.0 203.8,299.3 205.1,297.5 208.8,295.7 209.2,293.2Z"></path>
+      <path data-reg="N" d="M413.4,95.1 413.0,95.8 413.4,97.1 414.0,97.4 415.0,95.2 415.0,97.2 415.5,96.6 415.3,97.7 415.7,97.1 415.9,97.7 416.3,96.4 416.6,98.1 416.9,96.6 417.7,97.1 417.5,96.3 418.2,96.0 418.7,96.8 418.1,97.3 418.3,98.2 417.5,98.6 417.6,98.9 419.1,98.9 419.5,97.8 419.7,99.0 420.1,97.5 421.4,97.1 420.3,98.9 420.9,98.9 420.5,99.3 420.8,100.2 421.6,99.6 421.6,99.9 421.4,100.2 421.4,100.3 421.7,100.3 421.7,99.6 421.5,99.4 421.5,99.3 422.0,99.1 422.2,100.1 422.7,99.3 422.6,100.5 423.3,100.6 422.9,100.3 423.1,99.5 423.3,100.2 423.6,100.1 423.2,99.5 423.8,99.3 423.9,98.0 425.0,97.7 424.1,99.3 424.7,99.0 424.8,99.9 423.9,101.3 423.8,102.0 425.3,99.2 424.8,101.4 425.3,101.8 425.4,100.6 425.7,101.4 425.7,100.4 426.8,99.6 426.4,100.4 426.4,102.4 425.4,103.7 426.3,104.6 425.2,106.8 425.9,108.4 425.6,110.0 423.0,111.4 424.7,112.5 423.7,117.5 422.2,119.0 421.3,118.9 420.8,120.9 421.7,120.9 421.6,123.4 420.4,123.5 420.2,124.8 417.8,126.0 419.2,128.3 417.6,129.0 418.1,130.4 417.6,132.3 416.5,132.8 416.9,133.2 416.1,133.6 415.5,135.7 413.6,136.8 413.5,138.4 412.1,139.7 411.4,144.3 407.8,147.4 407.0,150.5 405.5,151.6 403.8,154.8 402.3,156.2 400.7,155.8 386.0,167.9 388.5,169.0 391.6,168.6 392.9,170.6 395.4,171.9 394.8,173.6 393.0,174.3 393.9,177.3 392.4,178.2 393.0,179.8 390.9,180.9 391.6,184.1 389.9,183.7 388.1,185.3 387.3,188.6 385.1,190.0 382.0,190.5 379.1,192.7 379.4,197.6 376.4,202.5 377.3,204.7 379.9,206.6 379.0,212.7 377.9,215.7 376.5,216.9 376.0,218.8 373.2,222.9 370.9,224.0 368.4,228.2 366.4,230.0 365.6,234.0 363.6,238.7 265.4,231.2 264.2,231.8 263.2,229.3 260.5,229.1 259.5,228.3 259.8,227.0 257.5,224.3 254.6,223.6 253.9,222.0 251.4,221.6 250.0,216.2 250.6,213.0 247.8,209.2 246.7,204.6 244.3,200.2 242.6,198.8 242.0,196.0 238.6,192.5 237.9,189.2 241.2,185.5 269.5,122.3 268.6,121.8 269.8,119.3 272.3,118.2 274.1,115.5 269.3,117.9 267.6,117.3 265.3,118.4 263.9,117.7 264.5,115.4 262.6,115.3 259.8,113.7 259.4,112.1 257.9,111.4 257.9,110.7 254.4,110.7 254.3,110.0 252.4,109.6 251.2,108.3 250.1,108.7 249.6,107.3 248.5,107.3 247.9,106.3 245.8,105.6 245.2,104.5 245.6,101.9 244.9,101.0 242.7,102.9 238.6,99.7 238.5,97.5 234.4,94.3 234.1,90.5 231.9,89.0 231.5,64.2 232.7,65.1 233.9,64.6 234.4,63.2 237.6,63.6 238.2,61.9 237.4,60.5 239.3,60.4 239.3,59.3 240.3,58.4 242.7,59.0 243.2,59.9 245.1,59.9 245.3,57.4 246.5,57.6 248.6,56.3 250.5,57.0 252.2,56.7 253.7,54.8 253.8,53.5 255.8,52.0 256.9,53.0 259.1,51.6 260.2,53.4 261.6,53.1 263.6,54.3 264.7,53.2 266.2,52.9 266.9,53.5 268.8,52.7 271.9,53.9 276.3,54.5 277.1,53.8 276.6,52.2 277.1,51.4 274.8,49.1 275.0,48.4 273.5,47.8 274.3,46.1 275.3,46.6 276.0,43.7 279.9,45.7 283.3,45.0 285.0,45.4 286.0,43.9 291.6,42.8 294.5,48.8 293.7,51.0 294.6,52.5 294.8,55.6 301.4,56.1 303.2,57.9 303.9,57.7 304.8,60.1 306.0,59.6 308.4,61.6 309.1,61.1 310.2,61.7 310.4,61.0 311.2,61.9 311.4,61.4 311.4,62.5 313.1,62.4 313.2,64.4 314.8,64.0 315.2,65.3 314.3,65.8 315.1,68.9 319.7,72.8 318.7,77.5 322.3,85.8 323.6,85.9 326.0,88.3 325.9,90.8 326.8,92.8 328.6,92.8 329.0,95.1 328.4,97.0 329.6,96.6 330.4,97.4 330.1,100.1 331.5,101.1 334.7,101.6 335.0,102.9 335.7,103.0 335.6,102.2 336.7,102.0 336.8,101.2 337.2,102.0 337.7,101.4 339.5,101.8 341.1,100.4 341.4,95.9 348.5,85.4 350.5,84.9 352.8,82.5 356.8,80.6 358.5,78.7 360.4,74.1 361.7,73.0 364.6,72.4 365.6,72.5 366.4,74.5 366.1,78.2 371.0,78.5 371.9,77.8 376.2,83.3 383.3,87.1 391.2,87.6 391.5,89.3 390.3,91.4 397.5,94.0 397.6,94.7 399.0,92.3 399.9,92.8 399.4,94.2 399.9,94.3 400.1,94.1 400.3,92.4 401.0,93.6 401.1,92.5 402.0,92.0 402.1,92.9 403.0,93.1 403.2,94.6 403.9,92.7 404.4,93.1 405.3,95.6 405.9,92.8 406.2,93.9 407.8,92.9 408.2,93.7 409.5,93.6 409.0,94.7 410.2,94.1 410.1,95.8 411.3,94.0 411.8,96.3 412.1,95.1 413.4,95.1Z"></path>
+      <path data-reg="NE" d="M558.0,180.4 562.3,178.9 562.6,180.5 559.2,183.6 558.9,186.3 557.6,186.8 557.6,189.3 560.7,189.1 561.4,191.1 564.9,189.3 565.6,190.6 567.5,189.7 569.1,191.3 568.5,192.9 569.3,193.6 569.7,192.8 570.9,192.9 572.5,191.0 571.7,189.4 572.2,187.6 573.6,188.0 572.2,185.2 572.6,183.8 573.7,183.9 574.2,182.8 575.9,183.0 575.7,184.3 576.4,185.0 579.0,184.5 580.6,185.9 585.4,185.2 592.8,186.9 594.0,186.0 594.6,186.5 595.9,185.8 596.4,190.0 597.7,192.3 597.7,193.4 597.4,193.6 597.5,194.0 597.6,194.3 598.0,193.4 597.8,194.8 598.6,196.3 598.1,202.5 596.0,202.4 594.2,200.2 591.7,199.8 589.0,201.4 588.1,200.9 587.3,204.2 580.2,206.7 576.9,206.0 576.2,207.0 573.8,206.8 573.4,208.3 571.8,208.1 571.4,209.0 570.9,208.9 570.2,210.9 570.6,211.4 565.1,214.5 562.5,212.3 562.7,210.1 562.0,209.1 559.6,209.3 561.3,207.7 561.3,206.8 562.7,206.2 562.0,204.2 562.4,203.1 565.2,201.5 564.6,200.0 561.4,198.2 557.4,199.7 556.9,201.4 554.2,202.6 553.7,204.3 553.1,203.8 551.9,204.2 550.2,206.2 549.2,205.7 548.6,207.0 547.3,206.2 545.4,207.0 544.3,204.6 543.5,205.4 540.7,205.8 538.8,203.5 539.8,202.8 539.9,201.2 540.8,200.8 541.6,198.5 540.2,196.9 539.3,196.9 539.6,194.7 538.1,193.8 538.1,192.5 540.4,190.5 539.5,189.1 540.4,186.2 541.9,184.6 540.6,184.3 542.8,183.3 542.3,184.4 543.6,184.6 545.4,186.1 548.0,186.4 549.0,185.1 549.6,185.5 549.5,184.9 550.8,184.8 552.6,182.7 553.4,182.7 553.6,181.2 558.0,180.4Z"></path>
+      <path data-reg="NE" d="M560.8,198.2 564.6,200.0 565.2,201.5 562.4,203.1 562.0,204.2 562.7,206.2 561.3,206.8 561.3,207.7 559.6,209.3 562.0,209.1 562.7,210.1 562.5,212.3 565.1,214.5 570.6,211.4 570.2,210.9 570.9,208.9 571.4,209.0 571.8,208.1 573.4,208.3 573.8,206.8 576.2,207.0 576.9,206.0 580.2,206.7 587.3,204.2 588.1,200.9 589.0,201.4 591.7,199.8 594.2,200.2 596.0,202.4 597.9,202.5 598.4,203.8 597.8,204.8 597.9,209.8 593.1,224.1 588.3,222.5 584.0,224.1 583.4,223.1 581.8,223.1 578.3,224.7 578.5,225.7 576.1,227.1 576.8,228.1 573.6,228.8 571.0,230.8 569.6,229.8 567.0,229.7 565.7,231.5 563.4,229.2 562.5,229.8 562.0,228.8 561.4,229.2 560.2,226.9 557.8,225.9 557.5,224.9 555.2,225.7 554.3,225.3 553.4,223.2 552.4,223.8 552.2,225.1 550.1,227.8 548.3,228.2 546.1,230.6 544.9,227.7 545.2,225.8 542.4,225.5 541.8,224.6 542.4,223.1 541.1,222.8 540.0,225.2 537.6,222.2 535.2,222.3 534.0,221.3 531.1,220.9 530.2,218.6 528.7,218.1 524.0,220.1 524.0,222.2 520.9,222.8 521.2,224.4 519.9,226.2 517.3,227.2 515.5,226.4 514.2,231.0 512.9,231.0 512.2,232.1 509.8,233.1 507.5,232.6 509.1,227.9 506.8,226.7 505.3,222.8 503.7,223.0 503.5,222.1 502.2,221.5 502.3,220.8 499.8,221.3 498.6,220.8 500.8,219.9 504.1,216.0 505.2,216.7 505.7,215.3 506.5,215.7 507.4,213.7 510.3,211.9 511.0,207.1 509.0,205.9 509.5,203.5 508.4,201.4 510.9,200.1 514.4,199.8 515.5,200.7 524.4,198.8 529.7,202.4 530.3,203.5 529.9,204.4 532.5,205.3 533.1,207.4 534.3,206.7 535.0,207.2 535.4,205.9 538.9,203.7 540.7,205.8 543.5,205.4 544.3,204.6 545.4,207.0 547.3,206.2 548.6,207.0 549.2,205.7 550.2,206.2 551.9,204.2 553.1,203.8 553.7,204.3 554.2,202.6 556.9,201.4 557.4,199.7 559.1,199.5 560.8,198.2Z"></path>
+      <path data-reg="NE" d="M491.7,126.7 495.0,129.4 499.2,129.6 500.2,130.9 500.2,132.2 497.6,136.7 499.5,138.6 498.4,139.8 498.9,141.6 500.4,142.1 499.5,143.9 500.7,145.7 500.2,147.2 502.3,147.3 501.9,148.6 502.7,149.3 500.4,155.6 501.4,157.1 500.3,158.5 500.9,158.9 500.3,160.3 502.1,163.1 505.2,165.2 504.9,169.0 505.6,172.1 505.0,173.0 506.0,177.7 505.5,178.8 507.4,183.3 507.2,186.2 508.1,188.5 512.0,189.7 512.7,191.0 513.7,190.8 512.8,191.8 513.1,194.0 511.8,195.8 510.9,200.1 508.4,201.4 509.5,203.5 509.0,205.9 511.0,207.1 510.3,211.9 507.4,213.7 506.8,215.4 505.7,215.3 505.2,216.7 504.1,216.0 500.8,219.9 498.2,220.9 495.8,224.8 493.0,225.7 491.3,229.3 485.1,230.0 481.3,233.2 477.9,233.8 477.2,235.2 474.4,233.6 474.0,231.9 471.8,231.3 469.4,232.1 466.2,229.6 461.9,232.4 460.7,234.1 461.7,237.5 463.7,238.7 462.8,239.8 463.5,241.3 463.1,242.4 461.9,242.5 459.6,247.9 457.9,247.8 456.4,251.2 454.4,251.1 453.3,249.9 450.7,251.5 449.6,251.1 448.2,252.0 448.2,253.2 444.2,255.8 442.0,254.5 439.4,254.2 436.5,251.0 436.3,249.2 437.1,248.3 434.3,243.1 432.1,243.7 432.0,244.8 431.1,245.4 428.7,245.3 428.6,244.7 429.8,242.9 430.6,237.6 430.3,234.3 431.2,233.0 430.6,231.4 429.5,230.8 429.5,228.4 428.0,224.3 428.9,222.0 431.5,219.3 431.1,218.9 432.0,216.2 434.3,212.1 435.6,205.7 438.0,203.1 444.3,201.3 445.9,199.6 447.9,200.1 449.8,197.5 453.7,195.8 454.4,193.9 457.6,190.3 462.7,189.2 467.2,191.4 469.9,190.2 473.6,190.0 474.8,188.7 476.2,183.5 475.6,181.8 472.5,179.0 472.1,172.4 476.3,167.8 476.7,165.3 475.8,161.4 474.4,159.1 474.8,158.2 474.3,157.5 475.9,154.2 474.2,152.5 473.8,150.3 477.8,145.2 478.7,143.3 478.5,141.5 481.2,137.9 481.9,138.5 485.7,137.7 487.4,135.6 486.8,135.3 488.8,134.7 491.5,131.2 491.9,130.3 490.9,128.9 491.1,127.3 491.7,126.7Z"></path>
+      <path data-reg="S" d="M334.6,438.6 338.5,440.3 340.3,440.1 340.8,440.9 343.3,441.4 345.0,440.7 347.8,440.9 349.4,442.3 353.4,442.9 354.9,444.5 354.7,445.2 355.7,445.6 356.9,444.5 359.3,445.3 361.2,444.7 361.8,445.3 364.2,445.4 367.2,444.5 368.5,446.1 368.4,447.0 371.2,447.9 373.2,451.9 372.8,452.4 373.6,452.9 372.7,454.2 372.8,456.2 373.9,457.3 373.7,459.1 372.9,459.6 374.4,460.8 375.7,463.3 377.1,464.1 376.8,465.3 377.9,466.8 379.2,467.4 377.4,470.7 377.6,472.5 381.4,472.7 382.2,471.9 382.9,472.7 384.8,472.3 387.4,473.1 388.6,472.5 389.9,473.6 388.4,477.7 389.0,479.0 391.2,477.4 392.4,478.8 393.6,477.4 395.1,480.0 394.6,480.8 395.7,481.6 397.1,481.3 394.3,485.0 392.8,485.5 392.9,486.6 390.8,488.0 388.5,493.1 379.6,493.5 373.8,497.2 371.2,496.1 369.6,494.3 367.9,493.6 367.4,494.4 367.1,493.6 365.2,494.5 364.4,493.9 364.2,494.7 363.2,493.9 362.0,494.8 362.1,495.6 360.0,493.9 358.6,494.1 358.3,493.5 358.0,494.1 358.6,494.3 357.4,494.5 355.9,496.7 356.1,497.3 353.8,497.3 353.3,498.0 352.8,497.1 352.6,497.9 350.5,497.1 348.1,498.6 347.2,500.1 348.3,503.2 345.8,503.9 345.5,504.8 344.0,502.6 338.5,502.9 336.4,502.4 333.7,500.5 327.4,500.0 325.3,498.9 319.9,499.6 317.0,497.4 312.9,498.1 311.5,497.4 310.0,495.3 310.1,494.1 308.6,493.0 308.8,490.2 307.7,487.5 306.8,487.9 305.9,486.6 304.9,486.5 304.6,487.4 304.6,485.5 303.0,486.2 303.4,486.9 301.7,486.5 300.3,487.1 299.6,488.7 298.5,487.4 297.1,487.0 296.7,484.8 299.5,480.2 299.4,476.9 301.1,472.3 301.1,469.3 302.2,467.6 300.9,464.0 304.6,461.1 306.4,453.4 310.2,451.2 312.1,445.4 321.7,439.4 325.9,440.3 327.6,439.3 328.9,440.4 332.7,440.1 333.2,441.0 334.2,440.6 334.6,438.6Z"></path>
+      <path data-reg="SE" d="M450.6,450.8 449.4,451.9 448.6,451.4 447.4,452.0 445.1,450.1 446.2,446.1 450.8,443.7 451.3,444.3 454.3,443.5 455.9,441.1 454.9,439.9 453.0,440.1 452.5,439.4 450.6,440.5 448.7,440.0 446.3,436.5 448.3,436.4 451.8,434.4 454.8,434.6 456.9,433.1 461.9,431.4 462.4,431.9 464.7,431.2 465.0,431.8 469.9,430.5 471.6,430.9 471.5,432.1 472.5,431.9 475.4,429.8 484.7,425.9 483.2,424.4 485.0,422.4 484.4,421.9 486.0,418.6 485.7,417.4 487.6,415.2 486.5,414.2 489.2,413.6 489.9,411.4 490.7,411.0 492.6,411.6 493.2,412.6 493.1,416.6 499.8,418.4 502.7,418.1 504.7,419.4 502.9,422.8 503.9,424.3 504.3,430.4 501.0,432.5 493.6,435.1 489.4,438.8 489.1,441.7 489.9,442.5 490.9,442.3 488.4,444.7 488.6,446.1 487.7,445.5 481.0,445.1 472.8,445.9 471.5,445.2 473.2,442.1 472.3,441.1 469.4,442.7 470.0,444.2 471.3,445.4 469.3,446.4 466.8,446.5 465.2,447.4 462.8,447.0 464.9,447.0 460.6,444.6 457.7,445.9 457.7,445.2 455.4,447.0 454.6,447.0 454.6,446.1 453.0,446.6 453.8,445.5 453.1,444.9 452.5,445.7 451.9,445.4 451.6,446.6 448.2,447.0 447.5,449.1 447.5,449.8 448.6,449.1 448.9,449.7 448.3,449.5 447.8,450.2 449.0,449.9 448.4,450.8 449.8,449.7 449.5,450.4 450.6,450.8ZM454.8,447.6 455.9,448.4 456.4,448.1 456.2,448.6 456.9,448.9 453.8,449.0 453.3,449.7 453.1,449.7 452.6,448.9 454.8,447.6Z"></path>
+      <path data-reg="NE" d="M562.7,161.4 565.6,161.1 569.7,163.8 572.8,163.4 577.9,163.9 580.6,163.0 588.0,164.9 591.5,170.0 594.0,181.0 594.9,181.9 595.9,185.8 594.6,186.5 594.0,186.0 592.8,186.9 585.4,185.2 580.6,185.9 579.0,184.5 576.4,185.0 575.7,184.3 575.9,183.0 574.2,182.8 573.7,183.9 572.6,183.8 572.2,185.2 573.6,188.0 572.2,187.6 571.7,189.4 572.5,191.0 570.9,192.9 569.7,192.8 569.3,193.6 568.5,192.9 569.1,191.3 567.5,189.7 565.6,190.6 564.9,189.3 561.4,191.1 560.7,189.1 557.6,189.3 557.6,186.8 558.9,186.3 559.4,183.3 562.5,180.8 562.3,178.9 561.1,178.6 558.0,180.4 553.6,181.2 553.4,182.7 552.6,182.7 550.8,184.8 549.5,184.9 549.6,185.5 549.0,185.1 548.0,186.4 545.4,186.1 543.6,184.6 542.3,184.4 542.8,183.3 541.0,183.6 540.9,182.6 542.9,179.5 545.5,179.2 547.8,176.4 549.0,173.9 548.4,173.9 548.5,173.0 551.2,170.2 555.2,161.2 561.1,159.7 562.7,161.4Z"></path>
+      <path data-reg="N" d="M116.4,239.2 114.5,239.7 111.1,238.3 111.5,237.3 115.7,235.4 117.4,233.3 117.1,231.9 123.8,232.0 126.5,234.7 129.5,232.0 132.0,232.8 131.8,230.4 132.7,230.8 134.8,229.5 135.8,232.2 137.1,232.3 139.6,229.5 139.8,226.1 141.0,225.3 144.5,225.7 148.9,224.3 149.1,225.4 151.6,224.7 151.6,221.4 153.4,221.0 154.0,218.9 154.6,219.3 155.0,218.8 154.2,217.4 154.7,214.9 155.8,214.2 157.3,214.7 159.6,209.2 171.1,209.3 173.7,211.1 173.8,212.4 175.7,214.2 176.3,215.7 177.2,215.0 178.7,215.8 179.1,219.2 180.0,219.7 180.2,218.8 181.4,219.0 182.4,222.3 183.8,222.3 184.5,223.5 185.7,223.5 186.4,223.1 186.8,221.2 187.7,221.5 188.6,220.5 191.5,222.6 192.4,224.1 191.0,226.9 191.5,229.3 189.9,229.6 190.0,231.2 191.1,231.6 190.7,232.9 192.2,235.3 190.8,236.8 191.8,239.0 190.4,243.6 192.5,247.8 192.3,253.8 191.7,253.7 191.1,256.8 207.7,256.8 209.4,258.7 210.1,257.9 211.6,258.7 214.9,258.8 215.9,263.2 213.0,266.3 213.1,270.2 215.0,271.4 216.4,276.6 218.2,278.1 216.9,280.3 215.7,280.4 213.7,282.5 213.5,286.6 210.4,289.8 210.6,290.8 209.2,293.2 208.8,295.7 205.1,297.5 203.9,299.4 201.3,298.2 200.7,297.0 199.4,297.1 199.3,296.2 196.5,297.0 195.0,296.0 192.3,297.3 190.7,296.2 186.7,297.2 185.9,295.3 182.5,292.6 182.5,291.1 181.7,290.3 181.4,290.9 181.0,290.3 180.1,291.0 178.3,290.6 177.4,289.5 175.0,289.2 174.4,288.0 172.4,288.7 170.7,286.3 168.9,285.9 168.1,283.5 166.6,282.4 165.5,283.6 164.5,283.5 162.4,282.3 162.4,281.7 157.1,279.5 155.5,279.8 154.5,281.1 151.8,280.3 151.3,280.8 150.3,279.9 149.4,280.6 149.4,280.0 147.6,279.8 146.1,278.4 146.1,276.3 143.0,275.5 143.0,274.1 142.3,275.2 142.2,274.3 141.1,274.6 141.0,272.9 138.1,272.7 138.3,271.1 137.5,270.7 137.3,268.2 135.8,268.9 134.6,268.1 135.4,265.3 133.9,264.9 133.5,262.6 134.1,262.1 133.1,260.9 133.7,260.1 133.1,259.1 134.3,258.4 134.0,257.5 134.8,256.8 134.4,254.9 133.0,253.7 133.3,252.1 132.3,251.0 132.0,248.8 134.2,244.7 133.5,240.5 134.2,238.7 132.9,236.5 131.8,236.0 130.1,238.7 128.4,237.8 127.8,238.2 128.2,237.3 127.3,237.8 126.8,237.0 126.5,237.9 126.4,237.4 125.5,238.0 124.6,237.3 123.9,238.1 121.0,237.8 120.3,238.6 116.4,239.2Z"></path>
+      <path data-reg="N" d="M217.7,30.7 215.0,37.4 214.9,41.2 216.3,44.4 216.3,46.3 219.0,47.7 218.5,54.2 219.9,54.1 219.4,55.8 221.8,56.4 226.1,61.7 231.2,62.8 231.7,63.7 231.5,79.4 214.2,79.4 211.3,85.8 210.2,86.9 210.3,88.2 208.6,91.6 210.1,94.8 207.4,95.7 206.6,97.3 203.3,97.1 203.1,95.6 200.9,93.4 200.7,92.3 198.8,92.2 198.2,91.4 196.2,91.4 196.0,92.4 193.0,93.6 191.3,95.5 190.6,98.3 191.2,100.3 189.9,104.1 190.6,104.9 190.1,105.5 191.3,106.2 192.1,108.5 189.8,106.2 187.5,105.3 185.8,105.6 183.7,101.2 176.5,95.5 176.9,94.3 178.1,95.0 179.8,93.7 179.6,91.7 181.4,88.8 180.5,88.3 180.5,86.3 177.8,82.1 177.5,77.6 176.2,75.5 176.1,72.6 177.3,71.2 177.1,66.4 176.2,66.4 174.6,60.9 172.0,58.5 173.3,56.6 173.5,53.0 171.5,51.8 168.7,51.8 166.9,49.3 164.7,49.6 163.6,48.9 162.6,46.3 162.8,45.2 158.2,46.0 153.0,44.2 154.0,41.7 153.9,39.9 152.7,37.2 150.2,34.5 150.6,33.3 149.9,29.8 151.0,27.4 149.4,25.2 146.4,23.8 141.3,16.7 141.7,16.0 143.2,16.5 145.3,18.9 151.3,18.5 154.4,22.6 156.0,21.3 158.7,21.9 158.7,20.2 160.1,22.3 161.4,23.0 162.4,22.6 162.5,20.8 165.9,21.3 165.6,23.1 167.5,23.7 168.1,24.5 167.8,25.3 169.7,26.7 171.5,24.6 173.1,25.4 173.2,23.6 172.3,22.2 172.9,19.9 175.8,20.2 175.9,18.8 177.6,17.6 182.1,19.3 184.5,17.7 185.3,18.9 185.4,18.0 187.0,17.9 187.7,16.6 191.0,16.5 191.7,14.1 195.1,13.3 194.6,12.1 197.3,12.9 199.6,12.3 201.0,9.2 203.4,8.5 205.7,5.9 204.7,2.3 203.7,1.3 208.1,1.9 211.5,0.5 212.1,1.1 212.7,0.8 213.3,2.5 214.8,3.4 214.9,4.9 214.3,9.4 212.3,12.5 217.9,13.2 219.7,14.6 218.8,16.0 218.9,17.6 220.6,18.4 220.1,19.4 222.1,21.4 220.9,22.3 220.9,23.7 219.6,24.3 219.8,25.2 216.8,27.2 217.7,28.3 217.1,29.5 217.7,30.7Z"></path>
+      <path data-reg="S" d="M335.9,581.3 334.9,581.0 335.0,582.2 335.7,581.7 335.5,583.0 333.5,583.8 332.6,585.7 334.5,586.8 334.9,588.5 335.5,588.5 335.1,590.6 331.9,593.7 327.0,605.6 319.0,613.1 315.0,615.6 314.6,614.8 313.3,614.7 313.2,613.5 313.6,612.3 314.5,612.8 314.8,610.7 314.2,607.9 314.8,606.3 316.5,604.7 317.4,605.4 318.9,603.3 319.4,600.5 320.2,601.2 321.6,599.6 321.3,600.6 322.9,602.1 323.9,602.5 325.1,601.6 327.6,596.4 326.0,593.1 327.1,590.3 325.3,590.7 324.4,592.3 324.1,593.4 325.5,594.2 322.0,595.7 320.2,598.4 315.4,597.3 314.3,595.7 312.8,595.5 311.5,594.1 310.0,589.3 308.6,588.9 306.5,586.8 304.6,586.9 299.2,582.6 297.2,579.5 293.4,579.3 291.8,578.3 290.8,576.5 289.7,577.5 287.2,576.4 286.5,574.5 285.7,574.4 285.5,572.9 284.2,572.4 282.1,569.7 280.8,570.2 280.7,571.5 279.9,571.4 277.6,573.4 275.5,573.6 275.8,570.1 275.3,568.9 273.7,568.2 273.1,566.2 269.8,564.4 268.7,562.6 267.3,562.2 267.4,561.5 266.3,561.3 265.8,559.7 263.8,559.1 263.4,558.2 259.4,557.9 257.0,561.1 255.7,560.6 254.4,561.3 252.4,561.0 251.9,559.9 250.6,559.5 253.1,558.5 255.1,556.6 256.2,553.6 258.6,552.8 260.9,550.8 264.0,546.7 264.9,546.5 266.7,542.6 269.3,541.9 269.4,540.4 271.0,539.2 271.3,537.4 272.8,537.1 275.6,534.4 275.5,533.0 277.4,532.6 277.6,530.6 279.5,530.8 280.2,531.7 280.7,530.2 279.1,528.9 281.3,527.8 281.6,526.8 282.4,527.5 283.4,526.2 284.1,526.5 285.2,525.4 285.0,524.7 287.9,522.7 288.9,523.4 289.2,522.6 290.4,522.7 289.6,521.5 291.8,521.4 292.3,519.3 293.2,519.1 293.7,517.6 294.3,518.5 295.7,518.3 295.9,517.2 296.6,517.8 297.2,516.4 298.0,517.2 299.3,516.7 299.0,516.0 299.8,515.6 300.8,516.6 301.0,515.6 301.8,516.3 303.5,513.2 303.7,513.9 304.9,513.9 305.9,512.3 308.0,511.2 309.9,512.2 311.2,511.8 311.5,512.7 312.7,512.0 313.8,512.4 313.6,511.4 315.1,511.4 315.7,510.7 316.8,511.3 316.6,512.6 317.6,511.9 318.5,512.2 318.9,511.4 319.3,512.0 320.2,511.7 320.9,510.5 320.7,511.5 321.4,511.4 321.7,512.7 322.1,511.8 322.5,512.4 323.6,511.9 325.9,513.7 326.4,513.0 329.3,513.4 329.8,512.7 330.8,514.0 332.0,514.2 332.0,513.3 332.7,513.3 332.4,514.0 333.3,514.4 334.0,513.5 335.1,514.7 336.3,514.5 337.3,515.2 336.4,515.6 337.6,516.0 337.2,516.7 338.1,516.5 338.2,517.4 338.7,516.7 338.9,517.5 339.7,517.6 339.6,517.0 341.3,516.8 341.8,517.4 342.2,516.9 343.1,518.4 344.3,518.1 345.2,519.5 345.9,519.1 348.2,521.5 350.5,522.4 351.6,524.4 352.9,524.5 353.8,527.2 355.0,527.2 355.0,528.1 357.5,531.2 361.6,531.6 361.7,532.3 363.2,531.8 364.6,532.8 365.1,531.8 365.5,532.6 367.4,531.9 367.9,532.6 369.2,532.0 369.5,532.8 370.6,532.2 371.7,534.7 370.3,534.6 368.9,536.7 368.0,536.5 367.5,539.5 368.2,540.4 366.9,541.9 367.7,542.1 366.8,543.6 365.5,543.3 365.7,543.8 365.6,544.3 364.9,543.8 364.5,544.7 366.4,546.3 365.3,544.8 367.8,543.9 371.4,545.9 366.7,552.9 361.9,564.4 355.3,574.0 348.0,581.2 338.3,587.4 335.3,590.5 336.3,587.1 335.1,585.5 338.8,586.0 339.8,585.0 338.6,584.9 341.7,584.4 344.3,581.3 345.1,582.1 344.7,581.2 345.2,579.9 346.3,580.6 348.2,579.5 349.4,576.7 349.2,573.3 350.2,573.9 352.1,572.9 352.3,570.6 355.5,569.4 356.3,568.3 356.1,562.1 356.4,562.0 357.1,562.8 357.5,562.7 357.5,561.7 358.0,562.8 357.0,563.5 358.3,564.1 358.8,560.8 357.9,559.6 357.0,559.7 356.8,561.2 353.0,561.8 352.9,563.4 350.9,562.7 351.3,560.8 350.5,560.3 349.7,560.8 349.4,560.7 348.8,559.6 348.0,559.5 348.3,557.2 347.3,556.5 346.8,560.1 347.6,560.5 347.3,561.3 348.6,561.2 349.0,562.5 350.3,562.2 350.3,562.5 349.6,563.9 349.0,562.9 347.8,563.9 347.3,568.4 346.9,566.7 345.9,566.8 346.2,570.3 344.2,571.0 345.1,573.7 342.4,574.5 342.4,576.5 337.8,577.2 336.7,578.8 336.1,583.2 335.9,581.3Z"></path>
+      <path data-reg="S" d="M309.8,503.6 311.5,497.4 313.8,498.2 317.0,497.4 319.9,499.6 325.3,498.9 327.4,500.0 333.7,500.5 336.4,502.4 338.5,502.9 344.0,502.6 345.5,504.8 345.8,503.9 348.3,503.2 347.2,500.1 348.1,498.6 350.5,497.1 352.6,497.9 352.8,497.1 353.3,498.0 353.8,497.3 356.1,497.3 355.9,496.7 357.4,494.5 358.6,494.3 358.0,494.1 358.3,493.5 358.6,494.1 360.0,493.9 362.1,495.6 362.0,494.8 363.2,493.9 364.2,494.7 364.4,493.9 365.2,494.5 367.1,493.6 367.4,494.4 367.9,493.6 369.6,494.3 371.2,496.1 373.8,497.2 379.6,493.5 387.7,492.8 388.4,493.1 388.6,496.1 390.0,496.9 387.3,502.6 387.1,504.9 388.6,505.8 387.7,507.7 388.0,509.2 388.8,509.3 388.3,511.2 390.4,511.5 390.1,512.5 389.4,512.1 388.1,513.2 388.4,514.2 389.2,513.9 389.5,514.5 387.6,516.8 388.8,518.6 387.7,519.4 388.3,519.7 388.7,523.3 388.0,524.2 388.4,525.5 387.6,528.7 385.8,532.3 386.2,533.0 385.1,534.5 377.8,538.9 371.4,545.9 367.6,543.9 365.3,544.8 366.5,546.2 366.0,546.1 364.8,545.3 364.7,544.0 365.6,544.5 365.5,543.3 366.8,543.6 366.8,542.8 367.6,542.6 367.9,541.7 366.9,541.9 368.2,540.4 367.5,539.5 368.0,536.5 368.9,536.7 370.3,534.6 371.7,534.8 370.6,532.2 369.5,532.8 369.2,532.0 367.9,532.6 367.4,531.9 365.5,532.6 365.1,531.8 364.6,532.8 363.2,531.8 361.7,532.3 361.6,531.6 357.5,531.2 355.0,528.1 355.0,527.2 353.8,527.2 352.9,524.5 351.6,524.4 350.5,522.4 348.2,521.5 345.9,519.1 345.2,519.5 344.3,518.1 343.1,518.4 342.2,516.9 341.8,517.4 341.3,516.8 339.6,517.0 339.7,517.6 338.9,517.5 338.7,516.7 338.2,517.4 338.1,516.5 337.2,516.7 337.6,516.0 336.4,515.6 337.3,515.2 336.3,514.5 335.1,514.7 334.0,513.5 333.3,514.4 332.4,514.0 332.7,513.3 332.0,513.3 332.0,514.2 330.8,514.0 329.8,512.7 329.3,513.4 326.4,513.0 325.9,513.7 323.6,511.9 322.5,512.4 322.1,511.8 321.7,512.7 321.4,511.4 320.7,511.5 320.9,510.5 320.2,511.7 319.3,512.0 318.9,511.4 318.5,512.2 317.6,511.9 316.6,512.6 316.8,511.3 315.7,510.7 315.1,511.4 313.6,511.4 313.8,512.4 312.7,512.0 311.5,512.7 311.2,511.8 308.6,511.9 308.9,510.8 309.5,510.8 309.2,509.9 309.8,510.2 309.4,509.6 311.1,508.3 310.7,507.0 311.3,507.0 309.8,504.7 310.4,504.2 309.8,503.6ZM391.2,515.4 392.0,516.3 389.8,520.5 390.2,521.4 388.8,522.4 388.8,519.8 389.5,519.5 388.9,518.6 389.7,517.9 389.1,516.5 391.2,515.4Z"></path>
+      <path data-reg="NE" d="M549.7,233.6 556.1,237.0 559.6,237.9 564.2,241.0 565.1,240.8 566.3,243.4 569.2,245.4 570.7,245.3 571.6,247.8 573.3,247.6 574.2,249.1 567.2,252.9 561.0,261.5 560.0,264.0 557.1,265.6 555.1,265.2 554.3,265.8 550.1,263.2 550.1,260.1 548.6,259.4 548.1,257.2 546.1,255.0 546.5,252.4 548.9,252.4 549.8,253.3 552.6,252.1 552.6,249.2 551.9,247.9 553.8,246.4 552.3,241.2 550.4,240.7 549.8,239.9 550.3,238.3 549.2,237.3 549.9,235.6 549.1,234.5 549.7,233.6Z"></path>
+      <path data-reg="SE" d="M425.8,459.7 425.2,461.8 423.5,462.6 423.2,461.6 422.1,461.5 421.8,462.5 420.3,462.6 413.6,466.3 412.7,467.1 412.5,468.5 399.9,477.3 398.8,478.5 398.8,480.2 396.0,482.6 397.1,481.3 395.7,481.6 394.6,480.8 395.1,480.0 393.6,477.4 392.4,478.8 391.2,477.4 389.4,479.3 388.6,478.5 388.8,475.3 389.9,473.6 388.6,472.5 387.4,473.1 384.8,472.3 382.9,472.7 382.2,471.9 381.4,472.7 377.6,472.5 377.4,470.7 379.2,467.4 377.9,466.8 376.8,465.3 377.1,464.1 375.7,463.3 374.4,460.8 372.9,459.6 373.7,459.1 373.9,457.3 372.8,456.2 372.7,454.2 373.6,452.9 372.8,452.4 373.3,452.2 372.5,451.7 371.9,448.8 371.0,447.7 368.4,447.0 368.5,446.1 367.2,444.5 364.2,445.4 361.8,445.3 361.2,444.7 359.3,445.3 356.9,444.5 355.7,445.6 354.7,445.2 354.9,444.5 353.4,442.9 349.4,442.3 347.8,440.9 340.8,440.9 340.3,440.1 338.5,440.3 334.9,438.5 334.2,440.6 333.2,441.0 332.7,440.1 328.9,440.4 327.6,439.3 325.9,440.3 321.7,439.4 320.0,440.8 319.7,439.8 330.3,432.6 331.9,429.6 335.4,425.9 335.4,422.8 337.0,422.5 338.6,420.2 338.4,416.8 342.4,413.6 342.1,410.8 342.8,408.9 346.6,404.5 350.7,402.8 352.3,399.4 357.0,397.4 358.2,396.0 359.8,395.4 361.6,396.7 365.4,396.9 368.7,398.0 373.8,397.4 375.5,398.6 378.2,398.3 377.5,400.5 378.6,403.4 379.5,403.8 381.2,401.3 382.4,401.5 382.7,405.1 383.8,405.8 384.0,403.1 384.9,401.4 391.3,400.7 393.7,401.1 393.8,399.3 395.8,401.1 397.2,400.8 397.8,399.4 399.1,400.8 399.6,398.8 402.0,398.5 403.0,399.6 405.5,398.3 406.0,399.6 409.2,402.3 408.2,404.4 408.3,405.9 410.3,407.1 411.2,409.3 409.9,410.4 409.0,412.8 410.5,414.4 410.9,417.6 411.7,417.9 412.7,420.2 412.5,421.3 416.3,420.3 417.2,421.0 417.8,420.3 418.6,421.6 420.2,422.0 420.0,424.3 419.3,425.3 418.5,425.3 418.4,426.7 417.4,427.8 418.6,430.5 416.9,431.6 418.8,432.5 417.7,433.2 416.9,435.2 417.8,436.9 421.7,438.9 421.3,439.4 421.9,440.8 420.6,441.4 422.8,442.4 422.4,444.5 425.7,443.9 425.8,444.9 429.3,443.3 429.6,444.2 430.6,443.5 431.1,443.9 431.7,442.9 432.3,443.2 432.1,441.8 430.7,441.8 432.6,440.7 432.2,439.5 433.1,439.5 433.0,440.7 434.4,439.9 434.3,440.7 434.9,440.7 436.0,439.7 437.1,440.7 439.0,440.1 441.2,438.2 446.1,436.8 447.1,437.1 448.7,440.0 450.6,440.5 452.5,439.4 453.0,440.1 454.9,439.9 455.9,441.0 454.3,443.5 451.3,444.3 450.8,443.7 446.3,445.9 445.8,448.7 444.8,449.7 447.4,452.0 445.5,452.3 444.6,451.4 442.2,452.8 442.9,453.4 441.9,454.4 440.5,453.9 440.7,454.7 439.7,454.6 439.9,455.4 438.6,455.2 437.0,456.0 437.0,459.1 435.3,459.4 434.6,458.6 430.3,458.1 425.8,459.7ZM438.7,460.5 438.1,460.6 438.0,460.8 436.6,461.0 436.1,460.2 437.6,458.9 438.1,457.5 439.7,458.4 439.4,459.2 439.7,459.4 439.0,459.4 438.7,459.8 439.7,461.0 439.1,461.4 438.7,460.5Z"></path>
+      <path data-reg="N" d="M413.1,224.1 411.7,226.4 413.9,226.5 413.8,227.6 415.4,228.6 415.0,230.1 416.3,231.9 417.8,231.6 418.4,232.8 419.4,233.1 419.7,234.2 418.1,237.0 420.4,238.5 421.0,242.0 422.3,243.9 424.7,243.9 425.4,244.6 427.5,244.0 427.9,245.3 431.1,245.4 432.5,243.8 432.5,245.4 431.9,246.6 430.6,247.0 430.5,248.1 426.9,250.7 424.7,251.5 425.0,252.6 424.1,253.1 423.6,255.5 421.9,256.9 420.7,260.0 418.5,261.5 420.6,265.1 426.6,266.8 425.6,267.3 423.1,266.9 423.4,267.9 422.2,268.8 423.0,269.1 422.2,270.7 425.3,271.2 423.0,272.1 421.9,273.4 422.2,277.3 423.0,277.5 422.6,278.1 424.0,279.4 424.0,280.5 425.6,280.4 425.5,281.1 423.7,282.0 423.9,285.9 423.3,287.7 426.1,287.3 422.4,288.4 422.3,286.4 421.6,285.7 421.0,288.0 416.5,288.0 413.0,290.6 410.4,291.8 409.2,291.6 408.4,292.7 406.9,292.1 406.2,293.1 405.4,291.4 404.1,291.4 404.1,290.5 403.0,290.2 402.5,291.8 403.2,294.3 402.4,295.9 400.1,293.4 398.0,293.5 396.5,292.2 396.2,293.1 394.9,293.3 394.8,290.8 390.7,293.1 389.7,290.5 388.5,293.5 388.3,289.5 386.3,288.3 386.3,287.3 384.4,285.4 382.6,287.8 381.1,287.0 380.4,285.2 378.6,286.7 376.8,290.1 376.6,292.8 368.3,288.0 362.6,286.0 362.4,283.5 364.1,281.6 363.7,280.4 364.8,279.0 361.4,281.3 359.7,283.9 359.2,286.3 357.9,285.8 358.2,285.4 357.5,285.7 357.2,283.0 356.3,282.4 357.6,279.5 357.2,276.3 356.6,275.9 357.3,270.9 356.0,268.6 357.0,266.4 355.7,265.5 355.7,264.1 357.7,258.0 357.5,254.4 358.3,253.1 357.8,251.6 360.6,246.8 361.0,243.3 362.4,241.8 365.4,234.8 366.4,230.0 368.4,228.2 370.9,224.0 373.2,222.9 376.0,218.8 376.5,216.9 377.9,215.7 379.6,210.5 379.9,206.6 377.3,204.7 376.4,202.5 379.4,197.6 379.1,192.7 382.0,190.5 385.1,190.0 387.3,188.6 387.6,186.2 389.7,183.7 391.6,184.1 390.9,180.9 393.0,179.8 392.4,178.2 393.9,177.3 393.0,174.3 394.8,173.6 395.5,172.1 392.9,170.6 391.6,168.6 389.7,169.2 386.1,168.2 387.1,167.2 388.2,167.7 389.6,165.4 391.9,165.0 396.3,166.7 398.5,166.2 399.4,166.7 399.8,168.3 401.4,168.4 405.1,170.7 406.9,182.4 405.1,188.7 404.6,193.5 402.9,196.2 401.8,196.1 401.3,197.1 402.8,198.7 403.7,198.1 405.1,198.5 405.3,199.7 403.7,200.8 405.0,200.8 405.5,202.3 406.2,202.2 406.9,204.2 407.2,203.6 407.9,204.3 407.9,205.4 408.9,205.9 409.0,206.8 412.0,210.5 412.7,210.7 414.6,209.0 418.7,208.0 420.7,209.9 420.2,213.9 419.6,214.7 415.6,216.0 415.8,216.7 414.0,219.1 414.0,223.0 412.8,223.5 413.1,224.1Z"></path>
+      <path data-reg="CO" d="M407.0,335.5 408.0,336.6 393.2,336.6 393.6,334.9 393.1,333.3 394.3,331.7 393.8,331.2 394.5,327.9 406.3,327.9 406.3,328.7 407.9,329.4 407.0,335.5Z"></path>
+      <g class="siglas">
+      <text x="235" y="150">Norte</text>
+      <text x="511" y="236">Nordeste</text>
+      <text x="313" y="331">Centro-Oeste</text>
+      <text x="435" y="395">Sudeste</text>
+      <text x="335" y="527">Sul</text>
+      </g>
+    </svg>
+    <div class="mapa-painel">
+      <label for="uf-select">Escolha sua região</label>
+      <select id="uf-select"><option value="">Selecione…</option><option value="N">Norte</option><option value="NE">Nordeste</option><option value="CO">Centro-Oeste</option><option value="SE">Sudeste</option><option value="S">Sul</option></select>
+      <div id="uf-lista"><p class="mapa-dica">Clique na sua região no mapa para ver os revendedores.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="clientes"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Clientes e parceiros</div>
+    <h2>Quem trabalha com a IWISS Brasil.</h2>
+    <p>Empresas que confiam nas nossas ferramentas e parceiros que elevam a IWISS Brasil para os projetos de mais alto padrão.</p>
+  </div>
+  <h3 class="sub">Principais clientes</h3>
+  <div class="logos logos-5">
+<div title="John Deere"><img src="img/clientes/john-deere.svg" alt="John Deere" loading="lazy"></div>
+<div title="BYD"><img src="img/clientes/byd.svg" alt="BYD" loading="lazy"></div>
+<div title="Grupo CAOA"><img src="img/clientes/caoa.svg" alt="Grupo CAOA" loading="lazy"></div>
+<div title="Kuhn do Brasil"><img src="img/clientes/kuhn.svg" alt="Kuhn do Brasil" loading="lazy"></div>
+<div title="Mascarello"><img src="img/clientes/mascarello.webp" alt="Mascarello" loading="lazy"></div>
+<div title="Blu Electric"><img src="img/clientes/blu-electric.svg" alt="Blu Electric" loading="lazy"></div>
+<div title="FuelTech"><img src="img/clientes/fueltech.webp" alt="FuelTech" loading="lazy"></div>
+<div title="Fórmula SAE"><img src="img/clientes/sae-brasil.webp" alt="Fórmula SAE" loading="lazy"></div>
+<div title="Psyche Aerospace"><img src="img/clientes/psyche-aerospace.webp" alt="Psyche Aerospace" loading="lazy"></div>
+<div title="Engetron"><img src="img/clientes/engetron.svg" alt="Engetron" loading="lazy"></div>
+<div title="Calesita"><img src="img/clientes/calesita.png" alt="Calesita" loading="lazy"></div>
+<div title="Bosch"><img src="img/clientes/bosch.webp" alt="Bosch" loading="lazy"></div>
+<div title="Progress Rail (Caterpillar)"><img src="img/clientes/progress-rail.webp" alt="Progress Rail, a Caterpillar company" loading="lazy"></div>
+<div title="Yak Tractors"><img src="img/clientes/yak-tractors.webp" alt="Yak Tractors" loading="lazy"></div>
+<div title="Hydac"><img src="img/clientes/hydac.svg" alt="Hydac" loading="lazy"></div>
+<div title="Linear Denki (antiga Hitachi Kokusai Linear)"><img src="img/clientes/linear-denki.webp" alt="Linear Denki" loading="lazy"></div>
+<div title="Noja Power"><img src="img/clientes/noja-power.webp" alt="Noja Power" loading="lazy"></div>
+<div title="BMB Mode Center"><img src="img/clientes/bmb.svg" alt="BMB Mode Center" loading="lazy"></div>
+<div title="IBL Construções e Energia"><img src="img/clientes/ibl.webp" alt="IBL Construções e Energia" loading="lazy"></div>
+<div title="GTS do Brasil"><img src="img/clientes/gts-do-brasil.webp" alt="GTS do Brasil" loading="lazy"></div>
+<div title="Lakatos"><img src="img/clientes/lakatos.webp" alt="Lakatos" loading="lazy"></div>
+<div title="Astec"><img src="img/clientes/astec.svg" alt="Astec" loading="lazy"></div>
+<div title="Fast.On Carregadores Veiculares"><img src="img/clientes/fast-on.webp" alt="Fast.On" loading="lazy"></div>
+<div title="Solar Prado"><img src="img/clientes/solar-prado.webp" alt="Solar Prado" loading="lazy"></div>
+<div title="Rede Massa (SBT)"><img src="img/clientes/rede-massa.webp" alt="Rede Massa (SBT)" loading="lazy"></div>
+
+  </div>
+</div></section>
+
+<section class="news" id="novidades"><div class="wrap">
+  <div class="news-txt">
+    <div class="eyebrow">Novidades e ofertas</div>
+    <h2>Receba cupons e lançamentos em primeira mão.</h2>
+    <p>Cadastre-se para receber ofertas exclusivas, campanhas promocionais e novidades da IWISS Brasil. Sem spam: você cancela quando quiser.</p>
+  </div>
+  <form class="news-form" id="news-form">
+    <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+    <div class="f2">
+      <label>Nome<input name="nome" required maxlength="80" autocomplete="name"></label>
+      <label>E-mail<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+    </div>
+    <div class="f3">
+      <label>WhatsApp (opcional)<input name="whatsapp" type="tel" maxlength="20" placeholder="(DDD) 99999-9999" autocomplete="tel"></label>
+      <label>Você é<select name="perfil" required><option value="">Selecione…</option><option>Profissional</option><option>Empresa</option><option>Revenda / distribuidor</option></select></label>
+      <label>Estado<select name="uf" required><option value="">UF</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></label>
+    </div>
+    <label class="chk"><input type="checkbox" name="consentimento" value="sim" required><span>Aceito receber ofertas e novidades por e-mail e WhatsApp. Li a <a href="privacidade.html" target="_blank">política de privacidade</a>.</span></label>
+    <button class="btn" type="submit">Quero receber ofertas</button>
+    <p class="news-msg" id="news-msg" role="status"></p>
+  </form>
+</div></section>
+
+<section class="mist" id="contato"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Fale conosco</div>
+    <h2>Vamos conversar.</h2>
+    <p>Mande o tipo de terminal e a bitola do cabo que a gente indica o alicate e a matriz certos.</p>
+  </div>
+  <h3 class="sub">Vendas e atendimento</h3>
+  <div class="contact">
+    <div><h3>WhatsApp</h3><a href="https://wa.me/5511971176664?text=Ol%C3%A1%2C%20vim%20pelo%20site%20iwiss.com.br" target="_blank" rel="noopener">(11) 97117-6664</a><small>Atendimento rápido e indicação de modelo</small></div>
+    <div><h3>Atendimento</h3><a href="mailto:contato@iwiss.com.br">contato@iwiss.com.br</a><small>Dúvidas e primeiro contato</small></div>
+    <div><h3>Pedidos e orçamentos</h3><a href="mailto:comercial@iwiss.com.br">comercial@iwiss.com.br</a><small>Compras com CNPJ, revenda e cotações</small></div>
+    <div><h3>Instagram</h3><a href="https://instagram.com/iwisstools_brasil" target="_blank" rel="noopener">@iwisstools_brasil</a><small>Novidades e aplicações</small></div>
+  </div>
+  <h3 class="sub" style="margin-top:40px">Pós-venda</h3>
+  <div class="contact">
+    <div><h3>Suporte técnico</h3><a href="mailto:suporte@iwiss.com.br">suporte@iwiss.com.br</a><small>Uso, ajuste e escolha da ferramenta</small></div>
+    <div><h3>Garantia</h3><a href="mailto:garantia@iwiss.com.br">garantia@iwiss.com.br</a><small>Informe o número de série gravado na ferramenta</small></div>
+    <div><h3>SAC</h3><a href="mailto:sac@iwiss.com.br">sac@iwiss.com.br</a><small>Reclamações, trocas e devoluções</small></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <img src="img/logo-iwiss.png" alt="IWISS Brasil">
+  <span>IWISS do Brasil Ind. e Com. Ltda. · CNPJ 48.725.699/0001-83 · Niterói – RJ</span>
+  <span>Representante oficial da <a href="https://www.iwiss.com" target="_blank" rel="noopener">IWISS Tools</a></span>
+  <p class="legal"><a href="privacidade.html" style="color:inherit">Política de privacidade</a> · © 2026 IWISS do Brasil Ind. e Com. Ltda. Todos os direitos reservados. IWISS Tools®, iCrimp® e IWISS&nbsp;Brasil® são marcas registradas de seus respectivos titulares. iCrimp® é uma submarca da IWISS Tools®.</p>
+</div></footer>
+
+<a class="wa" href="https://wa.me/5511971176664?text=Ol%C3%A1%2C%20vim%20pelo%20site%20iwiss.com.br">WhatsApp</a>
+<script>
+/* Revendedores por região (N, NE, CO, SE, S). Ex.: SE:[{nome:"Loja X",cidade:"Niterói – RJ",whatsapp:"5521999999999",site:"https://...",email:"..."}] */
+const REVENDEDORES = {};
+(function(){
+  const NOMES={N:'Norte',NE:'Nordeste',CO:'Centro-Oeste',SE:'Sudeste',S:'Sul'};
+  const paths=[...document.querySelectorAll('.mapa path')];
+  paths.forEach(p=>{const r=p.dataset.reg; if(REVENDEDORES[r]&&REVENDEDORES[r].length)p.classList.add('tem');
+    const t=document.createElementNS('http://www.w3.org/2000/svg','title'); t.textContent=NOMES[r]; p.appendChild(t);
+    p.addEventListener('mouseenter',()=>paths.forEach(q=>q.classList.toggle('hover',q.dataset.reg===r)));
+    p.addEventListener('mouseleave',()=>paths.forEach(q=>q.classList.remove('hover')));
+    p.addEventListener('click',()=>mostrar(r));});
+  const lista=document.getElementById('uf-lista'), sel=document.getElementById('uf-select');
+  function el(tag,cls,txt){const e=document.createElement(tag); if(cls)e.className=cls; if(txt)e.textContent=txt; return e;}
+  function link(href,txt){const a=el('a',null,txt); a.href=href; a.target='_blank'; a.rel='noopener'; return a;}
+  function mostrar(r){
+    paths.forEach(p=>p.classList.toggle('ativo',p.dataset.reg===r));
+    sel.value=r; lista.replaceChildren();
+    if(!r) return;
+    lista.appendChild(el('h4',null,'Região '+NOMES[r]));
+    const revs=REVENDEDORES[r]||[];
+    if(!revs.length){
+      lista.appendChild(el('p',null,'Ainda não temos revendedor nesta região. Compre direto com a IWISS Brasil, com envio para todo o país.'));
+      const b=link('https://wa.me/5511971176664?text='+encodeURIComponent('Olá, vim pelo site iwiss.com.br. Minha região: '+NOMES[r]),'Falar no WhatsApp ↗'); b.className='btn'; lista.appendChild(b);
+      const q=el('p',null,'Quer ser revendedor IWISS Brasil na sua região? Escreva para '); const m=document.createElement('a'); m.href='mailto:comercial@iwiss.com.br'; m.textContent='comercial@iwiss.com.br'; q.appendChild(m); q.style.marginTop='16px'; lista.appendChild(q);
+      return;
+    }
+    revs.forEach(v=>{const d=el('div','rev'); d.appendChild(el('strong',null,v.nome)); if(v.cidade)d.appendChild(el('span',null,v.cidade));
+      if(v.whatsapp)d.appendChild(link('https://wa.me/'+v.whatsapp,'WhatsApp')); if(v.site)d.appendChild(link(v.site,'Site')); if(v.email){const m=el('a',null,'E-mail'); m.href='mailto:'+v.email; d.appendChild(m);} lista.appendChild(d);});
+  }
+  sel.addEventListener('change',()=>mostrar(sel.value));
+})();
+</script>
+<script>
+(function(){const h=document.querySelector('header'),b=h.querySelector('.menu-btn');
+b.addEventListener('click',()=>{const o=h.classList.toggle('aberto');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');});
+h.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{h.classList.remove('aberto');b.setAttribute('aria-expanded','false');}));})();
+</script>
+<script>
+/* Endereço do Google Apps Script que grava na planilha (preencher após ativar). */
+const PLANILHA_URL = 'https://script.google.com/macros/s/AKfycbw3zS74sNgT0lentYNWcQCKQttjugwEmJD5cmgV2iD1sCEqNQqOoKWXsa8o4OmrQUat/exec';
+(function(){const f=document.getElementById('news-form'),msg=document.getElementById('news-msg'),b=f.querySelector('button');
+f.addEventListener('submit',async e=>{e.preventDefault(); if(f.website.value)return;
+  msg.className='news-msg'; msg.textContent='';
+  if(!PLANILHA_URL){msg.className='news-msg erro';msg.textContent='Cadastro ainda não ativado.';return;}
+  const d=new URLSearchParams(new FormData(f)); d.append('origem',location.hostname||'previa');
+  b.disabled=true;
+  try{await fetch(PLANILHA_URL,{method:'POST',mode:'no-cors',body:d}); f.reset(); msg.className='news-msg ok'; msg.textContent='Pronto! Você vai receber nossas ofertas e novidades.';}
+  catch(err){msg.className='news-msg erro'; msg.textContent='Não foi possível enviar agora. Tente de novo ou fale no WhatsApp.';}
+  finally{b.disabled=false;}});})();
+</script>
+</body>
+</html>
