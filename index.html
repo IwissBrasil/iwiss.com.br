@@ -75,6 +75,14 @@
   .card .ph.dl img{object-fit:contain;padding:12px}
   /* faixa laranja */
   .band{background:var(--orange);color:#fff}
+  .linha{position:relative;background:#111;color:#fff;overflow:hidden;padding:0!important}
+  .linha img{width:100%;height:clamp(260px,34vw,560px);object-fit:cover;object-position:center 60%;display:block}
+  .linha::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.45) 60%,rgba(0,0,0,.1) 100%)}
+  @media(max-width:600px){.linha img{height:340px}.linha::after{background:linear-gradient(0deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.6) 65%,rgba(0,0,0,.2) 100%)}}
+  .linha .wrap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding-bottom:36px}
+  .linha h2{color:#fff;font-size:clamp(24px,3.2vw,40px);margin:8px 0 6px;max-width:760px}
+  .linha p{color:#e4e8ea;font-size:17px;max-width:640px}
+  #catalogo{background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.55)),url(img/linha-bancada.webp) center/cover}
   .band .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-top:56px;padding-bottom:56px}
   .band h2{color:#fff;margin:0 0 6px}
   .band p{color:#ffe3d2}
@@ -173,6 +181,32 @@ header nav{margin-left:auto}
 .news-msg{font-size:14px;font-weight:600;min-height:1em}.news-msg.ok{color:#1a8a3a}.news-msg.erro{color:#c0392b}
 @media(max-width:960px){.news .wrap{grid-template-columns:1fr}}
 @media(max-width:600px){.news-form .f2,.news-form .f3{grid-template-columns:1fr}}
+  .carrossel{position:relative;border-radius:8px;overflow:hidden;background:#111}
+  .car-trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+  .car-trilho::-webkit-scrollbar{display:none}
+  .car-trilho figure{flex:0 0 100%;scroll-snap-align:start;position:relative;margin:0;aspect-ratio:16/9}
+  .car-trilho img{width:100%;height:100%;object-fit:cover;display:block}
+  .car-trilho figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 28px 36px;color:#fff;font-weight:700;font-size:18px;background:linear-gradient(0deg,rgba(0,0,0,.75),rgba(0,0,0,0))}
+  .car-btn{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--slate);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25);z-index:2}
+  .car-btn:hover{background:var(--orange);color:#fff}
+  .car-ant{left:16px}.car-prox{right:16px}
+  .car-pontos{position:absolute;left:0;right:0;bottom:14px;justify-content:center;display:flex;gap:8px;z-index:2}
+  .car-pontos button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.5);cursor:pointer}
+  .car-pontos button[aria-current="true"]{background:var(--orange);width:26px;border-radius:5px}
+  @media(max-width:600px){.car-trilho figure{aspect-ratio:4/3}.car-trilho figcaption{font-size:15px;padding:40px 16px 40px}.car-btn{width:38px;height:38px;font-size:20px}.car-ant{left:8px}.car-prox{right:8px}.car-pontos{left:0;right:0;bottom:14px;justify-content:center}}
+  .carrossel [hidden]{display:none!important}
+  .car-quad{background:none;border-radius:0;overflow:visible}
+  .car-quad .car-trilho{gap:16px}
+  .car-quad .car-trilho figure{flex:0 0 calc((100% - 32px)/3);aspect-ratio:1/1;border-radius:8px;overflow:hidden}
+  .car-quad .car-pontos{position:static;margin-top:14px}
+  .car-quad .car-pontos button{background:var(--line)}.car-quad .car-pontos button[aria-current="true"]{background:var(--orange)}
+  @media(max-width:600px){.car-quad .car-trilho figure{flex:0 0 85%}}
+  .capa{position:relative;border-radius:8px;overflow:hidden;margin-bottom:20px;background:#111}
+  .capa img{width:100%;height:clamp(240px,30vw,420px);object-fit:cover;display:block}
+  .capa::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,.25) 70%)}
+  .capa>div{position:absolute;left:40px;bottom:36px;right:40px;z-index:1;color:#fff;max-width:620px}
+  .capa h2{color:#fff;margin:8px 0 6px}.capa p{color:#e4e8ea;font-size:17px}
+  @media(max-width:600px){.capa>div{left:20px;right:20px;bottom:22px}.capa p{font-size:15px}}
 </style>
 </head>
 <body>
@@ -216,6 +250,12 @@ header nav{margin-left:auto}
   <div class="hero-img"><img src="img/hero-automotivo.webp" alt="Alicate IWISS iCrimp em uso em chicote elétrico automotivo"></div>
 </div></section>
 
+<section class="linha" aria-label="Linha completa de alicates"><img src="img/linha-completa.webp" alt="Linha completa de alicates de crimpagem IWISS e iCrimp expostos no showroom" loading="lazy"><div class="wrap">
+  <div class="eyebrow">Linha completa</div>
+  <h2>Mais de 200 modelos de alicates de crimpagem.</h2>
+  <p>Ferramentas manuais IWISS e iCrimp para cada tipo de terminal e conector.</p>
+</div></section>
+
 <section id="produtos"><div class="wrap">
   <div class="head">
     <div class="eyebrow">Linhas de produtos</div>
@@ -232,6 +272,53 @@ header nav{margin-left:auto}
     <div class="card"><div class="ph"><img src="img/paineis.webp" alt="Painel elétrico com bornes e fiação organizada" loading="lazy"></div><div class="bd">
       <h3>Terminais isolados e matrizes intercambiáveis</h3><p>Alicates com catraca para pré-isolados, matrizes intercambiáveis, desencapadores e cortadores de cabo.</p>
       <a class="link" href="https://wa.me/5511971176664?text=Ol%C3%A1%2C%20quero%20ajuda%20com%20alicates%20para%20terminais%20isolados%20e%20matrizes%20intercambi%C3%A1veis">Pedir indicação ↗</a></div></div>
+  </div>
+</div></section>
+
+<section class="mist" id="lancamentos"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Lançamentos</div>
+    <h2>Conheça nossos lançamentos para terminais de precisão.</h2>
+    <p>Nova linha de alicates com matrizes para micro terminais, conectores de placa e chicotes eletrônicos.</p>
+  </div>
+  <div class="carrossel car-quad" aria-roledescription="carrossel" aria-label="Lançamentos para terminais de precisão">
+    <div class="car-trilho" tabindex="0">
+      <figure><img src="img/galeria/precisao-1.webp" alt="Alicates para terminais de precisão" loading="lazy"><figcaption>Alicates para terminais de precisão</figcaption></figure>
+      <figure><img src="img/galeria/precisao-2.webp" alt="Matrizes para micro terminais" loading="lazy"><figcaption>Matrizes para micro terminais</figcaption></figure>
+      <figure><img src="img/galeria/precisao-3.webp" alt="Linha completa para terminais de precisão" loading="lazy"><figcaption>Linha completa para terminais de precisão</figcaption></figure>
+    </div>
+    <button class="car-btn car-ant" type="button" aria-label="Foto anterior">‹</button>
+    <button class="car-btn car-prox" type="button" aria-label="Próxima foto">›</button>
+    <div class="car-pontos"></div>
+  </div>
+</div></section>
+
+<section id="ferramentas"><div class="wrap">
+  <div class="capa"><img src="img/galeria/showroom.webp" alt="Showroom IWISS com a linha completa de ferramentas" loading="lazy"><div>
+    <div class="eyebrow">Showroom</div>
+    <h2>Conheça nossas ferramentas.</h2>
+    <p>Alicates e acessórios IWISS em ação, da bancada à indústria.</p>
+  </div></div>
+  <div class="carrossel car-quad" aria-roledescription="carrossel" aria-label="Fotos das ferramentas IWISS">
+    <div class="car-trilho" tabindex="0">
+      <figure><img src="img/galeria/milspec.webp" alt="Alicate MIL-SPEC para contatos usinados" loading="lazy"><figcaption>Alicate MIL-SPEC para contatos usinados</figcaption></figure>
+      <figure><img src="img/galeria/eletronica.webp" alt="Crimpagem em eletrônica e informática" loading="lazy"><figcaption>Crimpagem em eletrônica e informática</figcaption></figure>
+      <figure><img src="img/galeria/maleta.webp" alt="Maleta com alicates e extratores" loading="lazy"><figcaption>Maleta com alicates e extratores</figcaption></figure>
+      <figure><img src="img/galeria/terminais-abertos.webp" alt="Alicates para terminais abertos" loading="lazy"><figcaption>Alicates para terminais abertos</figcaption></figure>
+      <figure><img src="img/galeria/inox.webp" alt="Ferramenta para abraçadeira de aço inox" loading="lazy"><figcaption>Ferramenta para abraçadeira de aço inox</figcaption></figure>
+      <figure><img src="img/galeria/solar.webp" alt="Ferramentas para energia solar" loading="lazy"><figcaption>Ferramentas para energia solar</figcaption></figure>
+      <figure><img src="img/galeria/industrial.webp" alt="Conectores industriais" loading="lazy"><figcaption>Conectores industriais</figcaption></figure>
+      <figure><img src="img/galeria/fonte.webp" alt="Terminais de fonte e placa de vídeo" loading="lazy"><figcaption>Terminais de fonte e placa de vídeo</figcaption></figure>
+      <figure><img src="img/galeria/terminais.webp" alt="Crimpagem de terminais" loading="lazy"><figcaption>Crimpagem de terminais</figcaption></figure>
+      <figure><img src="img/galeria/linha-mesa.webp" alt="Alicates para cada tipo de terminal" loading="lazy"><figcaption>Alicates para cada tipo de terminal</figcaption></figure>
+      <figure><img src="img/galeria/produto-1.webp" alt="Alicate com catraca" loading="lazy"><figcaption>Alicate com catraca</figcaption></figure>
+      <figure><img src="img/galeria/olhal.webp" alt="Alicate para terminais de olhal" loading="lazy"><figcaption>Alicate para terminais de olhal</figcaption></figure>
+      <figure><img src="img/galeria/bolsa.webp" alt="Kit de ferramentas para oficina" loading="lazy"><figcaption>Kit de ferramentas para oficina</figcaption></figure>
+      <figure><img src="img/galeria/deutsch-kit.webp" alt="Kit para conectores Deutsch" loading="lazy"><figcaption>Kit para conectores Deutsch</figcaption></figure>
+    </div>
+    <button class="car-btn car-ant" type="button" aria-label="Foto anterior">‹</button>
+    <button class="car-btn car-prox" type="button" aria-label="Próxima foto">›</button>
+    <div class="car-pontos"></div>
   </div>
 </div></section>
 
@@ -294,6 +381,10 @@ header nav{margin-left:auto}
     <h2>Distribuidores autorizados.</h2>
     <p>Empresas e indústrias compram direto com a IWISS Brasil: <a href="mailto:comercial@iwiss.com.br?subject=Or%C3%A7amento%20IWISS%20para%20empresa">comercial@iwiss.com.br</a>. Para compras avulsas, encontre um distribuidor online ou um parceiro na sua região.</p>
   </div>
+  <h3 class="sub">Distribuidores online</h3>
+  <div class="logos logos-5">
+    <div title="Mr. Crimp"><a href="https://mrcrimp.com.br" target="_blank" rel="noopener"><img src="img/distribuidores/mrcrimp.webp" alt="Mr. Crimp" loading="lazy"></a></div>
+  </div>
   <h3 class="sub">Distribuidores regionais</h3>
   <div class="mapa">
     <svg viewBox="0 0 600 616" role="img" aria-label="Mapa do Brasil por região">
@@ -337,6 +428,25 @@ header nav{margin-left:auto}
       <select id="uf-select"><option value="">Selecione…</option><option value="N">Norte</option><option value="NE">Nordeste</option><option value="CO">Centro-Oeste</option><option value="SE">Sudeste</option><option value="S">Sul</option></select>
       <div id="uf-lista"><p class="mapa-dica">Clique na sua região no mapa para ver os revendedores.</p></div>
     </div>
+  </div>
+</div></section>
+
+<section class="mist" id="fabrica"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">A fábrica</div>
+    <h2>Conheça nossa fábrica.</h2>
+    <p>Estrutura própria de produção e distribuição. Cada ferramenta sai de lá com número de rastreabilidade gravado a laser.</p>
+  </div>
+  <div class="carrossel" aria-roledescription="carrossel" aria-label="Fotos da fábrica IWISS">
+    <div class="car-trilho" tabindex="0">
+      <figure><img src="img/galeria/sede.webp" alt="Sede da IWISS Tools Co." loading="lazy"><figcaption>Sede da IWISS Tools Co.</figcaption></figure>
+      <figure><img src="img/galeria/fabrica.webp" alt="Fábrica IWISS" loading="lazy"><figcaption>Fábrica IWISS</figcaption></figure>
+      <figure><img src="img/galeria/recepcao.webp" alt="Recepção da fábrica" loading="lazy"><figcaption>Recepção da fábrica</figcaption></figure>
+      <figure><img src="img/galeria/deposito.webp" alt="Centro de distribuição" loading="lazy"><figcaption>Centro de distribuição</figcaption></figure>
+    </div>
+    <button class="car-btn car-ant" type="button" aria-label="Foto anterior">‹</button>
+    <button class="car-btn car-prox" type="button" aria-label="Próxima foto">›</button>
+    <div class="car-pontos"></div>
   </div>
 </div></section>
 
@@ -478,6 +588,23 @@ f.addEventListener('submit',async e=>{e.preventDefault(); if(f.website.value)ret
   try{await fetch(PLANILHA_URL,{method:'POST',mode:'no-cors',body:d}); f.reset(); msg.className='news-msg ok'; msg.textContent='Pronto! Você vai receber nossas ofertas e novidades.';}
   catch(err){msg.className='news-msg erro'; msg.textContent='Não foi possível enviar agora. Tente de novo ou fale no WhatsApp.';}
   finally{b.disabled=false;}});})();
+</script>
+<script>
+document.querySelectorAll('.carrossel').forEach(c=>{
+  const t=c.querySelector('.car-trilho'),it=[...t.children],pts=c.querySelector('.car-pontos'),bt=c.querySelectorAll('.car-btn');let i=0,pausa=false;
+  const passo=()=>it.length>1?it[1].offsetLeft-it[0].offsetLeft:t.clientWidth;
+  const ult=()=>Math.max(0,it.length-Math.round(t.clientWidth/passo()));
+  const monta=()=>{pts.innerHTML='';const n=ult();bt.forEach(x=>x.hidden=n===0);pts.hidden=n===0;
+    for(let k=0;k<=n;k++){const d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Foto '+(k+1));d.addEventListener('click',()=>ir(k));pts.appendChild(d);}marca();};
+  const marca=()=>[...pts.children].forEach((d,k)=>d.setAttribute('aria-current',k===i));
+  const ir=k=>{const n=ult();i=k>n?0:k<0?n:k;t.scrollTo({left:i*passo()});marca();};
+  bt[0].addEventListener('click',()=>ir(i-1));bt[1].addEventListener('click',()=>ir(i+1));
+  t.addEventListener('scroll',()=>{const k=Math.round(t.scrollLeft/passo());if(k!==i){i=k;marca();}},{passive:true});
+  ['mouseenter','focusin','touchstart'].forEach(e=>c.addEventListener(e,()=>pausa=true,{passive:true}));
+  ['mouseleave','focusout'].forEach(e=>c.addEventListener(e,()=>pausa=false));
+  monta();addEventListener('resize',monta);
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(!pausa&&!document.hidden&&ult()>0)ir(i+1);},5000);
+});
 </script>
 </body>
 </html>
