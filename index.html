@@ -115,6 +115,7 @@
     .contact{grid-template-columns:1fr 1fr}
     section{padding:64px 0}
     .topbar .hide-m{display:none}
+    .topbar{font-size:12px;line-height:1.4}.topbar .wrap{height:auto;min-height:36px;padding-top:8px;padding-bottom:8px}
   }
 .creators{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-bottom:44px}
 .creator{border:1px solid var(--line);border-radius:6px;background:#fff;padding:20px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--slate);transition:.2s}
@@ -177,7 +178,7 @@ header nav{margin-left:auto}
 <body>
 
 <div class="topbar"><div class="wrap">
-  <span>Representante oficial IWISS Tools® no Brasil</span>
+  <span>Representante oficial da IWISS Tools® Co. em toda a América Latina</span>
   <span class="hide-m"><a href="mailto:contato@iwiss.com.br">contato@iwiss.com.br</a> · <a href="https://wa.me/5511971176664">(11) 97117-6664</a></span>
 </div></div>
 
@@ -265,7 +266,7 @@ header nav{margin-left:auto}
   <div class="grid g3">
     <div class="tile mist"><h3>Revenda e distribuição</h3><p>Tabela de atacado, pedido mínimo acessível e material de venda para lojas de materiais elétricos e distribuidores regionais.</p><a class="link" href="mailto:comercial@iwiss.com.br?subject=Quero%20ser%20revendedor%20IWISS">Pedir tabela de revenda ↗</a></div>
     <div class="tile mist"><h3>Empresas e indústrias</h3><p>Orçamentos com CNPJ para montadoras de chicotes, manutenção industrial, integradores solares e oficinas.</p><a class="link" href="mailto:comercial@iwiss.com.br?subject=Or%C3%A7amento%20IWISS%20para%20empresa">Pedir orçamento ↗</a></div>
-    <div class="tile mist"><h3>Profissionais</h3><p>Compre com nota fiscal e envio rápido pela nossa loja oficial no Mercado Livre.</p><a class="link" href="https://www.mercadolivre.com.br/pagina/iwiss" target="_blank" rel="noopener">Ir para a loja oficial ↗</a></div>
+    <div class="tile mist"><h3>Profissionais</h3><p>Compre com nota fiscal de um distribuidor autorizado, online ou na sua região. A gente indica o mais próximo de você.</p><a class="link" href="#distribuidores">Ver distribuidores ↗</a></div>
   </div>
 </div></section>
 
@@ -290,12 +291,8 @@ header nav{margin-left:auto}
 <section id="distribuidores"><div class="wrap">
   <div class="head">
     <div class="eyebrow">Onde comprar</div>
-    <h2>Lojas oficiais e distribuidores.</h2>
-    <p>Compre direto da IWISS Brasil ou de um parceiro autorizado na sua região.</p>
-  </div>
-  <h3 class="sub">Lojas oficiais</h3>
-  <div class="stores">
-    <a class="store" href="https://www.mercadolivre.com.br/pagina/iwiss" target="_blank" rel="noopener"><small>Loja oficial</small><h3>IWISS Brasil no Mercado Livre</h3><p>Linha IWISS e iCrimp com nota fiscal e envio para todo o Brasil</p><span class="btn">Comprar no Mercado Livre ↗</span></a>
+    <h2>Distribuidores autorizados.</h2>
+    <p>Empresas e indústrias compram direto com a IWISS Brasil: <a href="mailto:comercial@iwiss.com.br?subject=Or%C3%A7amento%20IWISS%20para%20empresa">comercial@iwiss.com.br</a>. Para compras avulsas, encontre um distribuidor online ou um parceiro na sua região.</p>
   </div>
   <h3 class="sub">Distribuidores regionais</h3>
   <div class="mapa">
@@ -453,7 +450,7 @@ const REVENDEDORES = {};
     lista.appendChild(el('h4',null,'Região '+NOMES[r]));
     const revs=REVENDEDORES[r]||[];
     if(!revs.length){
-      lista.appendChild(el('p',null,'Ainda não temos revendedor nesta região. Compre direto com a IWISS Brasil, com envio para todo o país.'));
+      lista.appendChild(el('p',null,'Ainda não temos revendedor nesta região. Fale com a gente que indicamos o distribuidor mais próximo de você.'));
       const b=link('https://wa.me/5511971176664?text='+encodeURIComponent('Olá, vim pelo site iwiss.com.br. Minha região: '+NOMES[r]),'Falar no WhatsApp ↗'); b.className='btn'; lista.appendChild(b);
       const q=el('p',null,'Quer ser revendedor IWISS Brasil na sua região? Escreva para '); const m=document.createElement('a'); m.href='mailto:comercial@iwiss.com.br'; m.textContent='comercial@iwiss.com.br'; q.appendChild(m); q.style.marginTop='16px'; lista.appendChild(q);
       return;
